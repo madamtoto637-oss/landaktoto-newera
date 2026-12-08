@@ -5,13 +5,13 @@
   <title>LANDAKTOTO : Link Resmi Situs Slot Gacor Maxwin Hari Ini Provider Slot88 Terpercaya</title>
   <link rel="icon" type="image/x-icon" href="https://imganekuan.com/uploads/9mre7x65.png" />
   <link rel="apple-touch-icon" href="https://imganekuan.com/uploads/9mre7x65.png">
-  <link rel="canonical" href="https://getasdesa.blorakab.go.id/lapak">
-  <link rel="amphtml" href="https://desa-blora-slotmaxwin-resmi.pages.dev/">
-  <link rel="alternate" hreflang="id-id" href="https://getasdesa.blorakab.go.id/lapak"/>
-  <link rel="alternate" href="https://getasdesa.blorakab.go.id/lapak"/>
-  <link rel="alternate" hreflang="id" href="https://getasdesa.blorakab.go.id/lapak"/>
-  <link rel="alternate" hreflang="en" href="https://getasdesa.blorakab.go.id/lapak"/>
-  <link rel="alternate" hreflang="x-default" href="https://getasdesa.blorakab.go.id/lapak"/>
+  <link rel="canonical" href="https://gqelectronicsllc.com/forum/">
+  <link rel="amphtml" href="https://gqelectronicsllc-slotmaxwin-resmi.pages.dev/">
+  <link rel="alternate" hreflang="id-id" href="https://gqelectronicsllc.com/forum/"/>
+  <link rel="alternate" href="https://gqelectronicsllc.com/forum/"/>
+  <link rel="alternate" hreflang="id" href="https://gqelectronicsllc.com/forum/"/>
+  <link rel="alternate" hreflang="en" href="https://gqelectronicsllc.com/forum/"/>
+  <link rel="alternate" hreflang="x-default" href="https://gqelectronicsllc.com/forum/"/>
   <meta name="keywords" content="landaktoto, slot gacor, slot88, landaktoto login, link landaktoto, slot maxwin, situs landaktoto">
   <link as='image' href='https://imgsaga.com/image/link-resmi-situs-slot-gacor-maxwin.webp' rel='preload'>
   <link crossorigin href='https://fonts.googleapis.com' rel='preconnect'>
@@ -271,7 +271,7 @@
     <meta property="og:price:amount" content="10000">
   <meta property="og:price:currency" content="IDR">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://getasdesa.blorakab.go.id/lapak">
+  <meta property="og:url" content="https://gqelectronicsllc.com/forum/">
   <meta property="og:image" content="https://imgsaga.com/image/link-resmi-situs-slot-gacor-maxwin.webp">
   <meta property="og:site_name" content="The Aromatherapy Institute in Egypt">
   <meta property="product:price:amount" content="10000">
@@ -291,7 +291,7 @@
     "request__controller": "product_pages",
     "request__action": "show",
     "request__domain": "teepublic.com",
-    "request__base_url": "https://getasdesa.blorakab.go.id/lapak",
+    "request__base_url": "https://gqelectronicsllc.com/forum/",
     "request__ab_tests": {
      "con-3051-pasf": "default"
     },
@@ -312,7 +312,7 @@
     "design__variant_id": "19G79A8C",
     "design__variant": "{\"Gender\":\"Male Fit\",\"Style\":\"Classic Slot 88\",\"Color\":\"Red\"}",
     "design__mock_image": "https://imgsaga.com/image/link-resmi-situs-slot-gacor-maxwin.webp",
-    "design__url": "https://getasdesa.blorakab.go.id/lapak",
+    "design__url": "https://gqelectronicsllc.com/forum/",
     "design__canvas": "SLOT GACOR",
     "design__canvas_canonical_name": "SLOT GACOR",
     "design__design_title": "Temukan informasi seputar LANDAKTOTO, mulai dari link resmi, pilihan provider Slot88 terpercaya, variasi permainan, hingga pembahasan Slot Gacor Maxwin hari ini.",
@@ -415,10 +415,10 @@
     </div>
    </div>
    <div class="vc-header-logo">
-    <a aria-label="Home Link" title="Home" href="https://getasdesa.blorakab.go.id/lapak" class="link vc-header-logo__wrapper link--1 link--default">
+    <a aria-label="Home Link" title="Home" href="https://gqelectronicsllc.com/forum/" class="link vc-header-logo__wrapper link--1 link--default">
      <span class='link__content'>
       <div class="header-mini__logo" bis_skin_checked="1">
-       <a href="https://getasdesa.blorakab.go.id/lapak">
+       <a href="https://gqelectronicsllc.com/forum/">
         <img alt="Slot thailand" src="https://imgaku.com/images/gif-lt.gif" style="height:50px; width:px; display:">
        </a>
       </div>
@@ -428,7 +428,7 @@
    </div>
    <div class='vc-header__search-container'>
     <div class='m-header__search m-header__search--animate jsHeadSearch inactive' data-navigation--header-target='searchFieldWrapper' data-sticky-header-target='searchRow'>
-     <form id="search_form" class="jsHeadSearchForm gtmSearchHeader input-group" action="https://getasdesa.blorakab.go.id/lapak" accept-charset="UTF-8" method="post">
+     <form id="search_form" class="jsHeadSearchForm gtmSearchHeader input-group" action="https://gqelectronicsllc.com/forum/" accept-charset="UTF-8" method="post">
       <input type="hidden" name="_method" value="patch" autocomplete="off" />
       <input type="hidden" name="authenticity_token" value="SEOgacoriSjsTwv8MriSNw5KsyqV7SxcuKPWCkOHPWqc69ZHaEMWFV-CLUNdpe3IV90JnlZWjJ2U8fOsR1A" autocomplete="off" />
       <div class='m-header__search-field-container'>
@@ -503,37 +503,37 @@
       <div class='m-explore-nav__tab-content'>
        </span>
        </a>
-       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Lebaran" data-href="https://getasdesa.blorakab.go.id/lapak" title="Lebaran Slot" href="https://getasdesa.blorakab.go.id/lapak" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
+       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Lebaran" data-href="https://gqelectronicsllc.com/forum/" title="Lebaran Slot" href="https://gqelectronicsllc.com/forum/" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
         <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
          <img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false">
         </span>
         <span class='link__content'>LANDAKTOTO</span>
        </a>
-       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Music" data-href="https://getasdesa.blorakab.go.id/lapak" title="Music SLOT GACOR" href="https://getasdesa.blorakab.go.id/lapak" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
+       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Music" data-href="https://gqelectronicsllc.com/forum/" title="Music SLOT GACOR" href="https://gqelectronicsllc.com/forum/" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
         <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
          <img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false">
         </span>
         <span class='link__content'>SLOT GACOR</span>
        </a>
-       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Sports" data-href="https://getasdesa.blorakab.go.id/lapak" title="GACOR" href="https://getasdesa.blorakab.go.id/lapak" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
+       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Sports" data-href="https://gqelectronicsllc.com/forum/" title="GACOR" href="https://gqelectronicsllc.com/forum/" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
         <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
          <img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false">
         </span>
         <span class='link__content'>LINK SLOT GACOR</span>
        </a>
-       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Movies" data-href="https://getasdesa.blorakab.go.id/lapak" title="Movie Situs Gacor" href="https://getasdesa.blorakab.go.id/lapak" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
+       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Movies" data-href="https://gqelectronicsllc.com/forum/" title="Movie Situs Gacor" href="https://gqelectronicsllc.com/forum/" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
         <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
          <img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false">
         </span>
         <span class='link__content'>SITUS SLOT GACOR</span>
        </a>
-       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Vintage" data-href="https://getasdesa.blorakab.go.id/lapak" title="Vintage Slot 77" href="https://getasdesa.blorakab.go.id/lapak" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
+       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Vintage" data-href="https://gqelectronicsllc.com/forum/" title="Vintage Slot 77" href="https://gqelectronicsllc.com/forum/" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
         <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
          <img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false">
         </span>
         <span class='link__content'>BANDAR SLOT GACOR</span>
        </a>
-       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Animals" data-href="https://getasdesa.blorakab.go.id/lapak" title="Animal SLOT GACOR Hari Ini" href="https://getasdesa.blorakab.go.id/lapak" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
+       <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Animals" data-href="https://gqelectronicsllc.com/forum/" title="Animal SLOT GACOR Hari Ini" href="https://gqelectronicsllc.com/forum/" class="link m-explore-nav__link link--1 link--default tp-btn--icon">
         <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
          <img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false">
         </span>
@@ -566,7 +566,7 @@
 {
   "@type": "Product",
   "@context": "https://schema.org",
-  "url": "https://getasdesa.blorakab.go.id/lapak",
+  "url": "https://gqelectronicsllc.com/forum/",
   "name": "LANDAKTOTO",
   "sku": "4302118744",
   "gtin": "n\/a",
@@ -711,27 +711,27 @@
    "@type": "ListItem",
    "position": 1,
    "name": "LANDAKTOTO",
-   "item": "https://getasdesa.blorakab.go.id/lapak"
+   "item": "https://gqelectronicsllc.com/forum/"
   }, {
    "@type": "ListItem",
    "position": 2,
    "name": "SLOT GACOR",
-   "item": "https://getasdesa.blorakab.go.id/lapak"
+   "item": "https://gqelectronicsllc.com/forum/"
   }, {
    "@type": "ListItem",
    "position": 3,
    "name": "LINK SLOT GACOR",
-   "item": "https://getasdesa.blorakab.go.id/lapak"
+   "item": "https://gqelectronicsllc.com/forum/"
   }, {
    "@type": "ListItem",
    "position": 4,
    "name": "SITUS SLOT GACOR",
-   "item": "https://getasdesa.blorakab.go.id/lapak"
+   "item": "https://gqelectronicsllc.com/forum/"
   }, {
    "@type": "ListItem",
    "position": 5,
    "name": "BANDAR SLOT GACOR",
-   "item": "https://getasdesa.blorakab.go.id/lapak"
+   "item": "https://gqelectronicsllc.com/forum/"
   }]
  }
 </script>
@@ -792,14 +792,14 @@
                </div>
               </div>
               <div class='m-product-preview__thumbs jsProductPreviewThumbs jsProductImgGlideCtrls' data-glide-el='controls'>
-               <a data-id="0" href="https://getasdesa.blorakab.go.id/lapak" class="link m-product-preview__thumb jsProductPreviewThumb jsCtrl on">
+               <a data-id="0" href="https://gqelectronicsllc.com/forum/" class="link m-product-preview__thumb jsProductPreviewThumb jsCtrl on">
                 <span class='link__content'>
                  <picture data-action='click-&gt;rudderstack--filter-clicked#track' data-cart-id='9a8c68d58aaa0c110ea9655af8a790a4' data-filter-name='thumbnail' data-glide-dir='0'>
                   <img alt='LANDAKTOTO : Link Resmi Situs Slot Gacor Maxwin Hari Ini Provider Slot88 Terpercaya by Hey cyecye' class='mockup' loading='lazy' src='https://imgsaga.com/image/link-resmi-situs-slot-gacor-maxwin.webp'>
                  </picture>
                 </span>
                </a>
-               <a data-id="1" href="https://getasdesa.blorakab.go.id/lapak" class="link m-product-preview__thumb jsProductPreviewThumb jsCtrl">
+               <a data-id="1" href="https://gqelectronicsllc.com/forum/" class="link m-product-preview__thumb jsProductPreviewThumb jsCtrl">
                 <span class='link__content'>
                  <picture data-action='click-&gt;rudderstack--filter-clicked#track' data-cart-id='9a8c68d58aaa0c110ea9655af8a790a4' data-filter-name='thumbnail' data-glide-dir='1'>
                   <img alt='George Kittle F Dallas Kittle by Hey cyecye' class='preview' loading='lazy' src='https://imgsaga.com/image/link-resmi-situs-slot-gacor-maxwin.webp'>
@@ -824,17 +824,17 @@
              <div class='m-cart-config__option radio-selector' data-action='change-&gt;rudderstack--filter-clicked#track' data-cart-id='9a8c68d58aaa0c110ea9655af8a790a4' data-controller='rudderstack--filter-clicked' data-filter-name='gender' data-rudderstack--filter-clicked-location-value='product_attributes'>
               <div class='m-cart-config__select-label'></div>
 <div class="LANDAKTOTO-slot">
-  <a href="https://desa-blora-slotmaxwin-resmi.pages.dev/" target="_blank" rel="nofollow noopener noreferrer" aria-label="Daftar LANDAKTOTO">
+  <a href="https://gqelectronicsllc-slotmaxwin-resmi.pages.dev/" target="_blank" rel="nofollow noopener noreferrer" aria-label="Daftar LANDAKTOTO">
     <img src="https://imganekuan.com/uploads/5ltxe8an.gif" alt="Tempat Daftar LANDAKTOTO" loading="lazy" decoding="async">
   </a>
 </div>
             </div>
            </div>
-<p data-path-to-node="3"><a href="https://getasdesa.blorakab.go.id/lapak">LANDAKTOTO</a> merupakan brand yang berfokus pada penyajian informasi seputar permainan slot online, pilihan provider Slot88, serta perkembangan tren Slot Gacor Maxwin hari ini. Melalui satu platform informasi, pengunjung dapat mengenali berbagai kategori permainan, memahami karakteristik provider, serta memperoleh penjelasan mengenai fitur dan pembaruan informasi yang berkaitan dengan dunia slot online.</p>
+<p data-path-to-node="3"><a href="https://gqelectronicsllc.com/forum/">LANDAKTOTO</a> merupakan brand yang berfokus pada penyajian informasi seputar permainan slot online, pilihan provider Slot88, serta perkembangan tren Slot Gacor Maxwin hari ini. Melalui satu platform informasi, pengunjung dapat mengenali berbagai kategori permainan, memahami karakteristik provider, serta memperoleh penjelasan mengenai fitur dan pembaruan informasi yang berkaitan dengan dunia slot online.</p>
            
-           <p data-path-to-node="3">Pembahasan <a href="https://getasdesa.blorakab.go.id/lapak">Slot Gacor Maxwin hari ini</a> dalam konteks LANDAKTOTO mencakup pengenalan variasi permainan, istilah yang umum digunakan, mekanisme dasar, serta fitur unggulan dari berbagai provider. Sementara itu, pembahasan Slot88 diarahkan pada pengenalan kategori permainan, karakteristik penyedia permainan, fitur Scatter dan Wild, serta informasi RTP yang membantu pengunjung memahami mekanisme setiap pilihan.</p>
+           <p data-path-to-node="3">Pembahasan <a href="https://gqelectronicsllc.com/forum/">Slot Gacor Maxwin hari ini</a> dalam konteks LANDAKTOTO mencakup pengenalan variasi permainan, istilah yang umum digunakan, mekanisme dasar, serta fitur unggulan dari berbagai provider. Sementara itu, pembahasan Slot88 diarahkan pada pengenalan kategori permainan, karakteristik penyedia permainan, fitur Scatter dan Wild, serta informasi RTP yang membantu pengunjung memahami mekanisme setiap pilihan.</p>
 
-<p data-path-to-node="3">Identitas LANDAKTOTO menjadi fokus utama pembahasan agar pengunjung dapat mengenali brand serta memahami ruang lingkup informasi yang tersedia. Setiap informasi mengenai <a href="https://getasdesa.blorakab.go.id/lapak">link resmi</a>, tautan layanan, pilihan provider Slot88, dan pembaruan platform perlu disajikan secara jelas serta diverifikasi untuk menghindari tautan tidak valid atau informasi yang menyesatkan. Istilah Maxwin juga menjadi bagian dari tren permainan slot, meskipun hasil permainan tetap bergantung pada peluang dan tidak dapat dipastikan.</p>
+<p data-path-to-node="3">Identitas LANDAKTOTO menjadi fokus utama pembahasan agar pengunjung dapat mengenali brand serta memahami ruang lingkup informasi yang tersedia. Setiap informasi mengenai <a href="https://gqelectronicsllc.com/forum/">link resmi</a>, tautan layanan, pilihan provider Slot88, dan pembaruan platform perlu disajikan secara jelas serta diverifikasi untuk menghindari tautan tidak valid atau informasi yang menyesatkan. Istilah Maxwin juga menjadi bagian dari tren permainan slot, meskipun hasil permainan tetap bergantung pada peluang dan tidak dapat dipastikan.</p>
 
 <p data-path-to-node="3">Dengan pendekatan informatif dan pembahasan yang terarah, LANDAKTOTO menghubungkan beberapa topik utama, yaitu link resmi, Slot Gacor Maxwin hari ini, serta pilihan provider Slot88 terpercaya. Penyajian informasi yang sistematis membantu pengunjung mengenali karakteristik masing-masing permainan, memahami fitur yang tersedia, serta memperhatikan kejelasan layanan, keamanan akses, dan risiko permainan berbasis peluang sebelum menentukan pilihan.</p>
 
@@ -1367,22 +1367,22 @@ p {
             <h4 class='h h--6 m-design__subtitles'>Trending Tags</h4>
             <nav class='m-design__additional-info-list'>
              <div class="m-search__related-results container__scrollable container__scrollable--wrap container__scrollable--slim">
-              <a href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default">
+              <a href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default">
                <span class='link__content'> Slot Online </span>
               </a>
-              <a href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default">
+              <a href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default">
                <span class='link__content'> Informasi Rtp Slot </span>
               </a>
-              <a href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default">
+              <a href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default">
                <span class='link__content'> Game Slot88 </span>
               </a>
-              <a href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default">
+              <a href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default">
                <span class='link__content'> Link Slot Gacor </span>
               </a>
-              <a href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default">
+              <a href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default">
                <span class='link__content'> Permainan Slot Terlengkap </span>
               </a>
-              <a href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default">
+              <a href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default">
                <span class='link__content'> Slot Maxwin Hari Ini </span>
               </a>
              </div>
@@ -1397,7 +1397,7 @@ p {
            <div class='jsSocial'>
             <ul class='m-social-share'>
              <li>
-              <a aria-label="Share to Twitter" onclick="window.open(this.href,&#39;pagename&#39;,&#39;resizable,height=400,width=600&#39;); return false" href="https://getasdesa.blorakab.go.id/lapak" class="link jsTwitterProductShare gtmTwitterProductShare twitter link--1 link--default">
+              <a aria-label="Share to Twitter" onclick="window.open(this.href,&#39;pagename&#39;,&#39;resizable,height=400,width=600&#39;); return false" href="https://gqelectronicsllc.com/forum/" class="link jsTwitterProductShare gtmTwitterProductShare twitter link--1 link--default">
                <span class='link__content'>
                 <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent teepublicon-variant--circle medium">
                  <img src="https://assets.teepublic.com/assets/teepublicons/twitter_x-e7ec227c1ad2634b8096bcccb765eddf5be0612af99dc39f81589c7440f53741.svg" loading="lazy" height="24" width="24" aria_hidden="true" focusable="false">
@@ -1406,7 +1406,7 @@ p {
               </a>
              </li>
              <li>
-              <a aria-label="Share to Facebook" onclick="window.open(this.href,&#39;pagename&#39;,&#39;resizable,height=400,width=600&#39;); return false" href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFbProductShare facebook link--1 link--default">
+              <a aria-label="Share to Facebook" onclick="window.open(this.href,&#39;pagename&#39;,&#39;resizable,height=400,width=600&#39;); return false" href="https://gqelectronicsllc.com/forum/" class="link gtmFbProductShare facebook link--1 link--default">
                <span class='link__content'>
                 <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent teepublicon-variant--circle medium">
                  <img src="https://assets.teepublic.com/assets/teepublicons/facebook-782a69eed8f8c44472034fa1a149c795915e716c13a0c9499e024cb5d43f3ba5.svg" loading="lazy" height="24" width="24" aria_hidden="true" focusable="false">
@@ -1415,7 +1415,7 @@ p {
               </a>
              </li>
              <li>
-              <a aria-label="Share to Linktree" target="_blank" href="https://getasdesa.blorakab.go.id/lapak" class="link gtmLinktreeProductShare linktree link--1 link--default">
+              <a aria-label="Share to Linktree" target="_blank" href="https://gqelectronicsllc.com/forum/" class="link gtmLinktreeProductShare linktree link--1 link--default">
                <span class='link__content'>
                 <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent teepublicon-variant--circle medium">
                  <img src="https://assets.teepublic.com/assets/teepublicons/linktree-77e016868e593884b6412143a45aad6268f47dc11dede4fe3dfec967af8379c7.svg" loading="lazy" height="24" width="24" aria_hidden="true" focusable="false">
@@ -1424,7 +1424,7 @@ p {
               </a>
              </li>
              <li>
-              <a aria-label="Save to Pinterest" onclick="window.open(this.href,&#39;pagename&#39;,&#39;resizable,height=400,width=600&#39;); return false" href="https://getasdesa.blorakab.go.id/lapak" class="link jsPinterestProductShare gtmPinterestProductShare pinterest link--1 link--default">
+              <a aria-label="Save to Pinterest" onclick="window.open(this.href,&#39;pagename&#39;,&#39;resizable,height=400,width=600&#39;); return false" href="https://gqelectronicsllc.com/forum/" class="link jsPinterestProductShare gtmPinterestProductShare pinterest link--1 link--default">
                <span class='link__content'>
                 <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent teepublicon-variant--circle medium">
                  <img src="https://assets.teepublic.com/assets/teepublicons/pinterest-bf44b194464a76e11f21f63eedb266534dafbdd4d28f646eb1f731f0737f1d27.svg" loading="lazy" height="24" width="24" aria_hidden="true" focusable="false">
@@ -1433,7 +1433,7 @@ p {
               </a>
              </li>
              <li>
-              <a aria-label="Share to Reddit" target="_blank" href="https://getasdesa.blorakab.go.id/lapak" class="link gtmRedditProductShare reddit link--1 link--default">
+              <a aria-label="Share to Reddit" target="_blank" href="https://gqelectronicsllc.com/forum/" class="link gtmRedditProductShare reddit link--1 link--default">
                <span class='link__content'>
                 <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent teepublicon-variant--circle medium">
                  <img src="https://assets.teepublic.com/assets/teepublicons/reddit-a08812dd6e957c987946f6fa3808df6dada5b1f95e538017767af02adfda49b8.svg" loading="lazy" height="24" width="24" aria_hidden="true" focusable="false">
@@ -1442,7 +1442,7 @@ p {
               </a>
              </li>
              <li>
-              <a aria-label="Share to Tumblr" target="_blank" href="https://getasdesa.blorakab.go.id/lapak" class="link jsTumblrProductShare gtmTumblrProductShare tumblr link--1 link--default">
+              <a aria-label="Share to Tumblr" target="_blank" href="https://gqelectronicsllc.com/forum/" class="link jsTumblrProductShare gtmTumblrProductShare tumblr link--1 link--default">
                <span class='link__content'>
                 <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent teepublicon-variant--circle medium">
                  <img src="https://assets.teepublic.com/assets/teepublicons/tumblr-72746366fce360d1a23b94973d204278af451141b23aebe1dd3671bfff083f2a.svg" loading="lazy" height="24" width="24" aria_hidden="true" focusable="false">
@@ -1500,7 +1500,7 @@ p {
               <p class='m-footer__guarantee-subtext'> 100% Free Exchanges. </p>
              </div>
              <p class='m-footer__guarantee-link'>
-              <a target="_blank" href="https://getasdesa.blorakab.go.id/lapak" class="link link__cta link__cta--on-dark link--default">
+              <a target="_blank" href="https://gqelectronicsllc.com/forum/" class="link link__cta link__cta--on-dark link--default">
                <span class='link__content'> SLOT GACOR </span>
               </a>
              </p>
@@ -1517,16 +1517,16 @@ p {
                <a data-gtm-footer-link-text="Create" style="--animation-order: " href="/contact" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Contact Us </span>
                </a>
-               <a data-gtm-footer-link-text="Coupon Codes" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Coupon Codes" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Coupon Codes </span>
                </a>
-               <a data-gtm-footer-link-text="FAQ" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="FAQ" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> FAQ </span>
                </a>
-               <a data-gtm-footer-link-text="Free Shipping" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Free Shipping" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Free Shipping </span>
                </a>
-               <a data-gtm-footer-link-text="Refunds &amp; Returns" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Refunds &amp; Returns" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Refunds &amp; Returns </span>
                </a>
                <a data-gtm-footer-link-text="Shipping Info" style="--animation-order: " href="/shipping" class="link gtmFooterLink link-collection__link link--1 link--default">
@@ -1545,22 +1545,22 @@ p {
                <a data-gtm-footer-link-text="About Us" style="--animation-order: " href="/about" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> About Us </span>
                </a>
-               <a data-gtm-footer-link-text="Accessibility" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Accessibility" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Accessibility </span>
                </a>
-               <a data-gtm-footer-link-text="Create a Dashery Store" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Create a Dashery Store" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Create a Dashery Store </span>
                </a>
-               <a data-gtm-footer-link-text="Careers" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Careers" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Careers </span>
                </a>
-               <a data-gtm-footer-link-text="Hire an Artist" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Hire an Artist" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Hire an Artist </span>
                </a>
-               <a data-gtm-footer-link-text="Social Responsibility" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Social Responsibility" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Social Responsibility </span>
                </a>
-               <a data-gtm-footer-link-text="TeePublic Reviews" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="TeePublic Reviews" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> TeePublic Reviews </span>
                </a>
               </div>
@@ -1570,22 +1570,22 @@ p {
              <div class="link-collection__body">
               <h4 class="h__h4 link-collection__header h--no-s">Explore</h4>
               <div class="link-collection__content">
-               <a data-gtm-footer-link-text="All Designs" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="All Designs" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> All Designs </span>
                </a>
-               <a data-gtm-footer-link-text="Content Directory" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Content Directory" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Content Directory </span>
                </a>
-               <a data-gtm-footer-link-text="Featured Designers" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Featured Designers" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Featured Artists </span>
                </a>
-               <a data-gtm-footer-link-text="Newest Designers" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Newest Designers" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Newest Designers </span>
                </a>
-               <a data-gtm-footer-link-text="Newest SLOT GACOR" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Newest SLOT GACOR" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Newest SLOT GACOR </span>
                </a>
-               <a data-gtm-footer-link-text="Tag Directory" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Tag Directory" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Tag Directory </span>
                </a>
               </div>
@@ -1595,13 +1595,13 @@ p {
              <div class="link-collection__body">
               <h4 class="h__h4 link-collection__header h--no-s">Artists</h4>
               <div class="link-collection__content">
-               <a data-gtm-footer-link-text="Create" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="Create" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Artist Signup </span>
                </a>
                <a data-gtm-footer-link-text="Design Guide" style="--animation-order: " href="https://assets.teepublic.com/assets/pdfs/designing-for-dtg-061ba741bd403ab1a5d84d0ed3ce584bae150e47068f0a275f72e64e8b577189.pdf" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> Design Guide </span>
                </a>
-               <a data-gtm-footer-link-text="TeePublic Blog" style="--animation-order: " href="https://getasdesa.blorakab.go.id/lapak" class="link gtmFooterLink link-collection__link link--1 link--default">
+               <a data-gtm-footer-link-text="TeePublic Blog" style="--animation-order: " href="https://gqelectronicsllc.com/forum/" class="link gtmFooterLink link-collection__link link--1 link--default">
                 <span class='link__content'> TeePublic Blog </span>
                </a>
               </div>
@@ -1846,7 +1846,7 @@ p {
              <h4>Your Cart is empty...</h4>
              <p>Discover something you'll love!</p>
              <div class='m-tray-cart__body-links'>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="animals" data-href="https://getasdesa.blorakab.go.id/lapak" href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="animals" data-href="https://gqelectronicsllc.com/forum/" href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
                <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
                 <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 48 48" width="16" height="16" focusable="false" aria-hidden="true">
                  <path fill-rule="evenodd" d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0 3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z" clip-rule="evenodd"></path>
@@ -1886,7 +1886,7 @@ p {
                </span>
                <span class='link__content'> food </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="funny" data-href="https://getasdesa.blorakab.go.id/lapak" href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="funny" data-href="https://gqelectronicsllc.com/forum/" href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
                <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
                 <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 48 48" width="16" height="16" focusable="false" aria-hidden="true">
                  <path fill-rule="evenodd" d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0 3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z" clip-rule="evenodd"></path>
@@ -1894,7 +1894,7 @@ p {
                </span>
                <span class='link__content'> funny </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="movies" data-href="https://getasdesa.blorakab.go.id/lapak" href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="movies" data-href="https://gqelectronicsllc.com/forum/" href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
                <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
                 <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 48 48" width="16" height="16" focusable="false" aria-hidden="true">
                  <path fill-rule="evenodd" d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0 3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z" clip-rule="evenodd"></path>
@@ -1910,7 +1910,7 @@ p {
                </span>
                <span class='link__content'> sci-fi </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="sports" data-href="https://getasdesa.blorakab.go.id/lapak" href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="sports" data-href="https://gqelectronicsllc.com/forum/" href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
                <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
                 <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 48 48" width="16" height="16" focusable="false" aria-hidden="true">
                  <path fill-rule="evenodd" d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0 3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z" clip-rule="evenodd"></path>
@@ -1918,7 +1918,7 @@ p {
                </span>
                <span class='link__content'> sports </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="television" data-href="https://getasdesa.blorakab.go.id/lapak" href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="television" data-href="https://gqelectronicsllc.com/forum/" href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
                <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
                 <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 48 48" width="16" height="16" focusable="false" aria-hidden="true">
                  <path fill-rule="evenodd" d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0 3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z" clip-rule="evenodd"></path>
@@ -1926,7 +1926,7 @@ p {
                </span>
                <span class='link__content'> television </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="vintage" data-href="https://getasdesa.blorakab.go.id/lapak" href="https://getasdesa.blorakab.go.id/lapak" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="vintage" data-href="https://gqelectronicsllc.com/forum/" href="https://gqelectronicsllc.com/forum/" class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon">
                <span class="teepublicon teepublicon--blue-default teepublicon-background--transparent">
                 <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 48 48" width="16" height="16" focusable="false" aria-hidden="true">
                  <path fill-rule="evenodd" d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0 3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z" clip-rule="evenodd"></path>
@@ -2297,31 +2297,31 @@ p {
             <div class="m-tray-shop__popular-topics">
              <h3>Browse All Topics</h3>
              <div class='m-tray-shop__popular-topics-content'>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="funny" data-href="https://getasdesa.blorakab.go.id/lapak" title="Funny" href="https://getasdesa.blorakab.go.id/lapak" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="funny" data-href="https://gqelectronicsllc.com/forum/" title="Funny" href="https://gqelectronicsllc.com/forum/" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
                <span class='link__content'> funny </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="music" data-href="https://getasdesa.blorakab.go.id/lapak" title="Music" href="https://getasdesa.blorakab.go.id/lapak" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="music" data-href="https://gqelectronicsllc.com/forum/" title="Music" href="https://gqelectronicsllc.com/forum/" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
                <span class='link__content'> music </span>
               </a>
               <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="anime" data-href="/SLOT GACOR/anime" title="Anime" href="/SLOT GACOR/anime" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
                <span class='link__content'> anime </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="movies" data-href="https://getasdesa.blorakab.go.id/lapak" title="Movies" href="https://getasdesa.blorakab.go.id/lapak" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="movies" data-href="https://gqelectronicsllc.com/forum/" title="Movies" href="https://gqelectronicsllc.com/forum/" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
                <span class='link__content'> movies </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="television" data-href="https://getasdesa.blorakab.go.id/lapak" title="Television" href="https://getasdesa.blorakab.go.id/lapak" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="television" data-href="https://gqelectronicsllc.com/forum/" title="Television" href="https://gqelectronicsllc.com/forum/" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
                <span class='link__content'> television </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="sports" data-href="https://getasdesa.blorakab.go.id/lapak" title="Sports" href="https://getasdesa.blorakab.go.id/lapak" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="sports" data-href="https://gqelectronicsllc.com/forum/" title="Sports" href="https://gqelectronicsllc.com/forum/" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
                <span class='link__content'> sports </span>
               </a>
               <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="sci-fi" data-href="/SLOT GACOR/sci-fi" title="Sci-Fi" href="/SLOT GACOR/sci-fi" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
                <span class='link__content'> sci-fi </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="vintage" data-href="https://getasdesa.blorakab.go.id/lapak" title="Vintage" href="https://getasdesa.blorakab.go.id/lapak" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="vintage" data-href="https://gqelectronicsllc.com/forum/" title="Vintage" href="https://gqelectronicsllc.com/forum/" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
                <span class='link__content'> vintage </span>
               </a>
-              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="animals" data-href="https://getasdesa.blorakab.go.id/lapak" title="Animals" href="https://getasdesa.blorakab.go.id/lapak" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
+              <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="animals" data-href="https://gqelectronicsllc.com/forum/" title="Animals" href="https://gqelectronicsllc.com/forum/" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
                <span class='link__content'> animals </span>
               </a>
               <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="drinks" data-href="/SLOT GACOR/drinks" title="Drinks" href="/SLOT GACOR/drinks" class="link m-tray-shop__popular-topic vc-pill vc-pill--on-dark link--default link--strong">
@@ -5826,27 +5826,27 @@ p {
 
 <nav class="mobile-nav" role="navigation" aria-label="Primary Mobile Navigation">
 
-<a href="https://desa-blora-slotmaxwin-resmi.pages.dev/" class="mobile-nav__item">
+<a href="https://gqelectronicsllc-slotmaxwin-resmi.pages.dev/" class="mobile-nav__item">
 <img src="https://imganekuan.com/uploads/9mre7x65.png" alt="Promo" loading="lazy">
 <span>Promo</span>
 </a>
 
-<a href="https://desa-blora-slotmaxwin-resmi.pages.dev/" class="mobile-nav__item">
+<a href="https://gqelectronicsllc-slotmaxwin-resmi.pages.dev/" class="mobile-nav__item">
 <img src="https://imganekuan.com/uploads/9mre7x65.png" alt="Login" loading="lazy">
 <span>Login</span>
 </a>
 
-<a href="https://desa-blora-slotmaxwin-resmi.pages.dev/" class="mobile-nav__item mobile-nav__item--primary">
+<a href="https://gqelectronicsllc-slotmaxwin-resmi.pages.dev/" class="mobile-nav__item mobile-nav__item--primary">
 <img src="https://imganekuan.com/uploads/9mre7x65.png" alt="Daftar" loading="lazy">
 <span>Daftar</span>
 </a>
 
-<a href="https://desa-blora-slotmaxwin-resmi.pages.dev/" class="mobile-nav__item">
+<a href="https://gqelectronicsllc-slotmaxwin-resmi.pages.dev/" class="mobile-nav__item">
 <img src="https://imganekuan.com/uploads/9mre7x65.png" alt="WhatsApp" loading="lazy">
 <span>WhatsApp</span>
 </a>
 
-<a href="https://desa-blora-slotmaxwin-resmi.pages.dev/" class="mobile-nav__item">
+<a href="https://gqelectronicsllc-slotmaxwin-resmi.pages.dev/" class="mobile-nav__item">
 <img src="https://imganekuan.com/uploads/9mre7x65.png" alt="Live Chat" loading="lazy">
 <span>Live Chat</span>
 </a>
@@ -5879,7 +5879,7 @@ p {
            onerror="this.src='https://dillonscorner.com/'">
     </div>
 
-    <button onclick="window.location.href='https://desa-blora-slotmaxwin-resmi.pages.dev/'">
+    <button onclick="window.location.href='https://gqelectronicsllc-slotmaxwin-resmi.pages.dev/'">
   GAS JP KAN SEKARANG !
 </button>
   </div>
