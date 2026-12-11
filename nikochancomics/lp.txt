@@ -61,6 +61,7 @@
 <meta name="robots" content="index, follow">
 <meta content='LANDAKTOTO menghadirkan informasi link resmi situs slot gacor deposit pulsa yang mencakup pilihan permainan, ketentuan transaksi, mekanisme permainan, serta penjelasan seputar Maxwin hari ini.'>
 <meta property="og:description" content="LANDAKTOTO menghadirkan informasi link resmi situs slot gacor deposit pulsa yang mencakup pilihan permainan, ketentuan transaksi, mekanisme permainan, serta penjelasan seputar Maxwin hari ini.">
+<meta name="keywords" content="landaktoto, slot gacor, slot deposit pulsa, slot pulsa, slot gacor hari ini, slot online, link landaktoto, slot maxwin">
 <meta property="og:price:amount" content="99.00">
 <meta property="og:price:currency" content="USD">
 <meta property="og:type" content="website">
