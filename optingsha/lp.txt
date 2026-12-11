@@ -1,7 +1,7 @@
 
   <!DOCTYPE html>
   <html lang="id">
-      <!--SEO RABANGROUP-->
+      <!--SEO LANDAKTOTO-->
   <head prefix="og: https://www.optingsha.com.ar/obras.php fb: https://www.optingsha.com.ar/obras.php product: https://www.optingsha.com.ar/obras.php">
       <script data-breeze="1">
           var LOCALE = 'id\u002DID';
@@ -18,7 +18,7 @@
       <meta name="description"
           content="LANDAKTOTO menghadirkan link slot gacor hari ini dengan pembahasan permainan populer, fitur jackpot, dan fenomena Maxwin terbesar di dunia slot online.">
       <meta name="keywords"
-          content="landaktoto, slot gacor, slot, landaktoto login, situs gacor, slot maxwin, slot online, situs slot gacor, link slot gacor, slot gacor hari ini">
+          content="landaktoto, slot gacor, slot maxwin, landaktoto login, situs gacor, slot maxwin, slot online, situs slot gacor, link slot gacor, slot gacor hari ini">
       <meta name="distribution" content="Global" />
       <meta name="rating" content="general" />
       <meta name="geo.region" content="ID" />
