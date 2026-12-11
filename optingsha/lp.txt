@@ -2,7 +2,7 @@
   <!DOCTYPE html>
   <html lang="id">
       <!--SEO RABANGROUP-->
-  <head prefix="og: https://optingsha.com.ar/ fb: https://optingsha.com.ar/ product: https://optingsha.com.ar/">
+  <head prefix="og: https://www.optingsha.com.ar/obras.php fb: https://www.optingsha.com.ar/obras.php product: https://www.optingsha.com.ar/obras.php">
       <script data-breeze="1">
           var LOCALE = 'id\u002DID';
           var BASE_URL = 'https\u003A\u002F\u002Fwww.mothercare.co.id\u002F';
@@ -49,15 +49,15 @@
           href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-regular-webfont.woff2">
       <link rel="preload" as="font" crossorigin="anonymous"
           href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-thin-webfont.woff2">
-      <link rel="amphtml" href="https://skatexboard.com/pages/about-us">
-      <link rel="alternate" hreflang="id-id" href="https://skatexboard.com/pages/about-us"/>
-      <link rel="alternate" href="https://skatexboard.com/pages/about-us"/>
-      <link rel="alternate" hreflang="id" href="https://skatexboard.com/pages/about-us"/>
-      <link rel="alternate" hreflang="en" href="https://skatexboard.com/pages/about-us"/>
-      <link rel="alternate" hreflang="x-default" href="https://skatexboard.com/pages/about-us"/>
+      <link rel="amphtml" href="https://optingsha-modeanehin-paling-gacor.pages.dev/">
+      <link rel="alternate" hreflang="id-id" href="https://optingsha-modeanehin-paling-gacor.pages.dev/"/>
+      <link rel="alternate" href="https://optingsha-modeanehin-paling-gacor.pages.dev/"/>
+      <link rel="alternate" hreflang="id" href="https://optingsha-modeanehin-paling-gacor.pages.dev/"/>
+      <link rel="alternate" hreflang="en" href="https://optingsha-modeanehin-paling-gacor.pages.dev/"/>
+      <link rel="alternate" hreflang="x-default" href="https://optingsha-modeanehin-paling-gacor.pages.dev/"/>
       <link rel="icon" type="image/x-icon" href="https://imganekuan.com/uploads/9mre7x65.png">
       <link rel="shortcut icon" type="image/x-icon" href="https://imganekuan.com/uploads/9mre7x65.png">
-      <link rel="canonical" href="https://optingsha.com.ar/">
+      <link rel="canonical" href="https://www.optingsha.com.ar/obras.php">
 
 
       <style>
@@ -202,7 +202,7 @@
       <meta name="google-site-verification" content="4ZDoFnJ6NA4aM6QdGkwHgfei-eBKmPr_qWcw3jgBsRg" />
       <meta property="og:description"
           content="LANDAKTOTO menghadirkan link slot gacor hari ini dengan pembahasan permainan populer, fitur jackpot, dan fenomena Maxwin terbesar di dunia slot online.">
-      <meta property="og:url" content="https://optingsha.com.ar/">
+      <meta property="og:url" content="https://www.optingsha.com.ar/obras.php">
       <meta property="product:price:amount" content="10.000">
       <meta property="product:price:currency" content="IDR">
       <script type="text/javascript" id="klevu_initsessiondata">
@@ -585,7 +585,7 @@
                               <div class="header_panel_info">
                                   <ul>
                                       <li class="download-app-link">
-                                          <a href="https://skatexboard.com/pages/about-us">
+                                          <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/">
                                               <img width="14" height="14" alt="download icon" loading="lazy"
                                                   src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/app.png">
                                               download apps
@@ -597,7 +597,7 @@
                                                           download app from:
                                                           <div class="view code app_store">
                                                               <a class="sh-store-link"
-                                                                  href="https://skatexboard.com/pages/about-us" target="_blank"
+                                                                  href="https://optingsha-modeanehin-paling-gacor.pages.dev/" target="_blank"
                                                                   ng-click="callAction($event, 'appStore')">
                                                                   <img loading="lazy" width="200" height="60"
                                                                       alt="app store" class="sh-store-link__image"
@@ -606,7 +606,7 @@
                                                           </div>
                                                           <div class="view code play_store">
                                                               <a class="sh-store-link" data-test="google-play-link"
-                                                                  href="https://skatexboard.com/pages/about-us" target="_blank"
+                                                                  href="https://optingsha-modeanehin-paling-gacor.pages.dev/" target="_blank"
                                                                   ng-click="callAction($event, 'appStore')">
                                                                   <img loading="lazy" width="200" height="60"
                                                                       alt="google play" class="sh-store-link__image"
@@ -620,7 +620,7 @@
                                       </li>
 
                                       <li>
-                                          <a href="https://skatexboard.com/pages/about-us">
+                                          <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/">
                                               <img loading="lazy" width="22" height="22" alt="gift registry icon"
                                                   src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_white.svg">
                                               gift registry </a>
@@ -724,13 +724,13 @@
                               </div>
                               <div class="header_panel_info">
                                   <ul>
-                                      <li><a href="https://skatexboard.com/pages/about-us"><img loading="lazy" width="22"
+                                      <li><a href="https://optingsha-modeanehin-paling-gacor.pages.dev/"><img loading="lazy" width="22"
                                                   height="22" alt="store finder icon"
                                                   src="https://imganekuan.com/uploads/9mre7x65.png">LOGIN</a></li>
-                                      <li><a href="https://skatexboard.com/pages/about-us"><img loading="lazy" width="22"
+                                      <li><a href="https://optingsha-modeanehin-paling-gacor.pages.dev/"><img loading="lazy" width="22"
                                                   height="22" alt="Kanmo Circle logo"
                                                   src="https://imganekuan.com/uploads/9mre7x65.png">DAFTAR</a></li>
-                                      <li><a href="https://skatexboard.com/pages/about-us" target="_blank"><img loading="lazy"
+                                      <li><a href="https://optingsha-modeanehin-paling-gacor.pages.dev/" target="_blank"><img loading="lazy"
                                                   width="22" height="22" alt="Whatsapp logo"
                                                   src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg">
                                               Contact Us</a></li>
@@ -772,7 +772,7 @@
               </div>
               <div class="header content"><span data-action="toggle-nav" class="action nav-toggle"><span>Toggle
                           Nav</span></span>
-                  <a class="logo" href="https://optingsha.com.ar/" title="" aria-label="store logo">
+                  <a class="logo" href="https://www.optingsha.com.ar/obras.php" title="" aria-label="store logo">
                       <img src="https://imgaku.com/images/gif-lt.gif" title="" alt="" width="155" height="28">
                   </a>
 
@@ -782,19 +782,19 @@
                           <div class="top-header-components-mc mobile-component">
                               <div class="header_panel_info">
                                   <ul>
-                                      <li><a href="https://optingsha.com.ar/"><span><img loading="lazy" width="22"
+                                      <li><a href="https://www.optingsha.com.ar/obras.php"><span><img loading="lazy" width="22"
                                                       height="22" alt="Kanmo Circle logo"
                                                       src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/KanmoCircle.svg"></span>about
                                               Kanmo Circle</a></li>
-                                      <li><a href="https://optingsha.com.ar/"><img loading="lazy" width="22"
+                                      <li><a href="https://www.optingsha.com.ar/obras.php"><img loading="lazy" width="22"
                                                   height="22" alt="gift registry icon"
                                                   src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_blue.svg">gift
                                               registry</a></li>
-                                      <li><a href="https://optingsha.com.ar/"><span><img loading="lazy" width="22"
+                                      <li><a href="https://www.optingsha.com.ar/obras.php"><span><img loading="lazy" width="22"
                                                       height="22" alt="store finder icon"
                                                       src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/storefinder_blue.svg"></span>store
                                               finder</a></li>
-                                      <li><a href="https://optingsha.com.ar/" target="_blank"><span><img loading="lazy"
+                                      <li><a href="https://www.optingsha.com.ar/obras.php" target="_blank"><span><img loading="lazy"
                                                       width="22" height="22" alt="Whatsapp logo"
                                                       src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"></span>contact
                                               us</a></li>
@@ -812,7 +812,7 @@
                                       data-toggle-mobile-nav="false">
                                       <li id="vesitem-884521742308061573800708"
                                           class=" nav-item level0 submenu-left subhover  dropdown level-top "><a
-                                              href="https://optingsha.com.ar/" style="font-size:12px;"
+                                              href="https://www.optingsha.com.ar/obras.php" style="font-size:12px;"
                                               class=" nav-anchor"><span>LANDAKTOTO</span><span class="caret"></span><span
                                                   class="opener"></span></a>
                                           <div class="submenu animated  dropdown-menu"
@@ -2267,7 +2267,7 @@
                                       </li>
                                       <li id="vesitem-8845517423080611320572800"
                                           class=" nav-item level0 submenu-left subhover  dropdown level-top "><a
-                                              href="https://optingsha.com.ar/"
+                                              href="https://www.optingsha.com.ar/obras.php"
                                               style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>SLOT 
                                                   GACOR</span><span class="caret"></span><span class="opener"></span></a>
                                           <div class="submenu animated  dropdown-menu"
@@ -2517,7 +2517,7 @@
                                       </li>
                                       <li id="vesitem-8845817423080611645503736"
                                           class=" nav-item level0 submenu-left subhover  dropdown level-top "><a
-                                              href="https://optingsha.com.ar/"
+                                              href="https://www.optingsha.com.ar/obras.php"
                                               style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>SLOT 
                                                   RESMI</span><span class="caret"></span><span class="opener"></span></a>
                                           <div class="submenu animated  dropdown-menu"
@@ -2669,7 +2669,7 @@
                                       </li>
                                       <li id="vesitem-8846117423080611688273500"
                                           class=" nav-item level0 submenu-left subhover  dropdown level-top "><a
-                                              href="https://optingsha.com.ar/"
+                                              href="https://www.optingsha.com.ar/obras.php"
                                               style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>SITUS 
                                                   GACOR</span><span class="caret"></span><span class="opener"></span></a>
                                           <div class="submenu animated  dropdown-menu"
@@ -2773,7 +2773,7 @@
                                       </li>
                                       <li id="vesitem-884641742308061459618024"
                                           class=" nav-item level0 submenu-left subhover  dropdown level-top "><a
-                                              href="https://optingsha.com.ar/"
+                                              href="https://www.optingsha.com.ar/obras.php"
                                               style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>LINK 
                                               SLOT GACOR</span><span class="caret"></span><span class="opener"></span></a>
                                           <div class="submenu animated  dropdown-menu"
@@ -2938,7 +2938,7 @@
                                       </li>
                                       <li id="vesitem-8846717423080612122176647"
                                           class=" nav-item level0 submenu-left subhover  dropdown level-top "><a
-                                              href="https://optingsha.com.ar/" style="max-lines: 2;
+                                              href="https://www.optingsha.com.ar/obras.php" style="max-lines: 2;
                                               line-height: 20px;
                                               width:100%;
                                               font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>SITUS 
@@ -3090,7 +3090,7 @@
                                       </li>
                                       <li id="vesitem-88470174230806170878408"
                                           class=" nav-item level0 submenu-left subhover  dropdown level-top "><a
-                                              href="https://optingsha.com.ar/" style="white-space: nowrap;
+                                              href="https://www.optingsha.com.ar/obras.php" style="white-space: nowrap;
                                               font-size:12px;
                                               " class=" nav-anchor"><span>SLOT GACOR 
                                                   HARI INI</span><span class="caret"></span><span class="opener"></span></a>
@@ -3164,7 +3164,7 @@
                                       </li>
                                       <li id="vesitem-8847317423080612096131144"
                                           class=" nav-item level0 submenu-left subhover  dropdown level-top "><a
-                                              href="https://optingsha.com.ar/" target="_self"
+                                              href="https://www.optingsha.com.ar/obras.php" target="_self"
                                               data-hover-color="#fff !important" data-hover-bgcolor="#02bb4c !important"
                                               data-color="#fff !important" data-bgcolor="#02bb4c !important"
                                               style="color: #fff !important;background-color: rgb(153, 129, 51) !important; font-weight: Bold;"
@@ -3180,7 +3180,7 @@
                                   <div class="account-label">
                                       <a href="/customer/account" class="account-link">Akun Saya</a>
                                   </div>
-                                  <button><a href="https://skatexboard.com/pages/about-us">Masuk</a></button>
+                                  <button><a href="https://optingsha-modeanehin-paling-gacor.pages.dev/">Masuk</a></button>
                               </div>
 
                           </div>
@@ -3302,7 +3302,7 @@
                   </script>
 
                   <div class="actions dropdown options switcher-options no-chevron account-dropdown">
-                      <a class="action toggle switcher-trigger" href="https://optingsha.com.ar/" title="Akun Saya"
+                      <a class="action toggle switcher-trigger" href="https://www.optingsha.com.ar/obras.php" title="Akun Saya"
                           data-mage-init='{"dropdown":{"dialog":null}}' data-toggle="dropdown"
                           data-trigger-keypress-button="true">
 
@@ -3312,7 +3312,7 @@
                       <div class="dropdown switcher-dropdown" data-target="dropdown">
                           <ul class="header links">
                               <li class="link authorization-link loginRevamp" data-label="Atau">
-                                  <a href="https://skatexboard.com/pages/about-us">
+                                  <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/">
                                       Masuk / buat akun </a>
                               </li>
 
@@ -3328,12 +3328,12 @@
 
 
                               <li>
-                                  <a href="https://optingsha.com.ar/">
+                                  <a href="https://www.optingsha.com.ar/obras.php">
                                       buat akun </a>
                               </li>
                               <li>
 
-                                  <a href="https://optingsha.com.ar/">
+                                  <a href="https://www.optingsha.com.ar/obras.php">
                                       <span>Bantuan</span>
                                   </a>
                               </li>
@@ -3343,7 +3343,7 @@
 
                   <div
                       class="actions dropdown options switcher-options no-chevron no-chevron wishlist-dropdown dropdown-lg">
-                      <a class="action toggle switcher-trigger" href="https://optingsha.com.ar/"
+                      <a class="action toggle switcher-trigger" href="https://www.optingsha.com.ar/obras.php"
                           title="Daftar Keinginan">
 
                           <span class="abs-visually-hidden">Daftar Keinginan</span>
@@ -3352,7 +3352,7 @@
                   </div>
 
                   <div data-block="minicart" class="minicart-wrapper">
-                      <a class="action showcart" href="https://optingsha.com.ar/"
+                      <a class="action showcart" href="https://www.optingsha.com.ar/obras.php"
                           data-bind="scope: 'minicart_content'">
                           <span class="text empty" data-bind="
               css: {
@@ -3528,7 +3528,7 @@
                 "@context": "https://schema.org",
                 "@type": "Organization",
                 "name": "LANDAKTOTO",
-                "url": "https://optingsha.com.ar/",
+                "url": "https://www.optingsha.com.ar/obras.php",
                 "logo": "https://imgaku.com/images/gif-lt.gif",
                 "description": "LANDAKTOTO menghadirkan link slot gacor hari ini dengan pembahasan permainan populer, fitur jackpot, dan fenomena Maxwin terbesar di dunia slot online.",
                 "foundingDate": "2024",
@@ -3557,19 +3557,19 @@
                   "@type": "ListItem",
                   "position": 1,
                   "name": "LANDAKTOTO",
-                  "item": "https://optingsha.com.ar/"
+                  "item": "https://www.optingsha.com.ar/obras.php"
                 },
                 {
                   "@type": "ListItem",
                   "position": 2,
                   "name": "SLOT GACOR",
-                  "item": "https://optingsha.com.ar/"
+                  "item": "https://www.optingsha.com.ar/obras.php"
                 },
                 {
                   "@type": "ListItem",
                   "position": 3,
                   "name": "SLOT GACOR HARI INI",
-                  "item": "https://optingsha.com.ar/"
+                  "item": "https://www.optingsha.com.ar/obras.php"
                 }
                 ]
               }
@@ -3581,7 +3581,7 @@
                                           </div>
                                       </div>
                                       <div class="kc-cashback check">
-                                          <a href="https://skatexboard.com/pages/about-us" class="kc-points-lable">
+                                          <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/" class="kc-points-lable">
                                               <img src="https://imganekuan.com/uploads/9mre7x65.png"
                                                   class="kcpoints-img" width="30px">
                                               <span>Hadiah Jackpot <span class="price">Rp.10.000.000</span> - <span
@@ -3880,7 +3880,7 @@
                           </tr>
                           <tr>
                             <td class="label">Kategori</td>
-                            <td class="value"><a href="https://optingsha.com.ar/" style="color: #ffe680; text-decoration: none; font-weight: bold; text-shadow: 0 0 6px rgba(255, 215, 0, 0.5);">SLOT GACOR</a></td>
+                            <td class="value"><a href="https://www.optingsha.com.ar/obras.php" style="color: #ffe680; text-decoration: none; font-weight: bold; text-shadow: 0 0 6px rgba(255, 215, 0, 0.5);">SLOT GACOR</a></td>
                           </tr>
                           <tr>
                             <td class="label">Server</td>
@@ -3908,7 +3908,7 @@
                                   </div>
                                   <div class="product-config">
                                       <div class="product-add-form">
-                                          <form data-product-sku="52135545-AYO01" action="https://optingsha.com.ar/"
+                                          <form data-product-sku="52135545-AYO01" action="https://www.optingsha.com.ar/obras.php"
                                               method="post" id="product_addtocart_form">
                                               <input type="hidden" name="product" value="600193">
                                               <input type="hidden" name="selected_configurable_option" value="">
@@ -3949,14 +3949,14 @@
                                                               </div>
                                                           </div>
                                                           <div class="actions">
-                                                              <a href="https://skatexboard.com/pages/about-us"><button
+                                                              <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/"><button
                                                                       type="button" title="add to cart"
                                                                       class="action primary tocart"
                                                                       id="product-addtocart-button"
                                                                       style="background: linear-gradient(135deg, rgb(255, 208, 0), rgb(153, 129, 51)); text-transform: uppercase;">
                                                                       <span>LOGIN</span></button></a>
 
-                                                              <a href="https://skatexboard.com/pages/about-us"
+                                                              <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/"
                                                                   class="action towishlist"
                                                                   data-action="add-to-wishlist"><span>DAFTAR</span></a>
                                                               <script type="text/x-magento-init">
@@ -4131,14 +4131,14 @@
                                                   height="608">
                                           </div>
 
-                                          <a href="https://optingsha.com.ar/" class="prev" tabindex="-1">
+                                          <a href="https://www.optingsha.com.ar/obras.php" class="prev" tabindex="-1">
                                               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24"
                                                   stroke="currentColor">
                                                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                       d="M15 19l-7-7 7-7"></path>
                                               </svg>
                                           </a>
-                                          <a href="https://optingsha.com.ar/" class="next" tabindex="-1">
+                                          <a href="https://www.optingsha.com.ar/obras.php" class="next" tabindex="-1">
                                               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24"
                                                   stroke="currentColor">
                                                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -4147,14 +4147,14 @@
                                           </a>
 
                                           <div class="controls">
-                                              <a href="https://optingsha.com.ar/" class="zoom zoom-in">
+                                              <a href="https://www.optingsha.com.ar/obras.php" class="zoom zoom-in">
                                                   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24"
                                                       stroke="currentColor" stroke-width="2">
                                                       <path stroke-linecap="round" stroke-linejoin="round"
                                                           d="M12 4v16m8-8H4"></path>
                                                   </svg>
                                               </a>
-                                              <a href="https://optingsha.com.ar/" class="zoom zoom-out">
+                                              <a href="https://www.optingsha.com.ar/obras.php" class="zoom zoom-out">
                                                   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24"
                                                       stroke="currentColor" stroke-width="2">
                                                       <path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4">
@@ -4163,7 +4163,7 @@
                                               </a>
                                           </div>
 
-                                          <a href="https://optingsha.com.ar/" class="close">
+                                          <a href="https://www.optingsha.com.ar/obras.php" class="close">
                                               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24"
                                                   stroke="currentColor">
                                                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -4173,55 +4173,55 @@
                                       </div>
 
                                       <div class="thumbnails ">
-                                          <a class="item active" href="https://optingsha.com.ar/" title="View Image">
+                                          <a class="item active" href="https://www.optingsha.com.ar/obras.php" title="View Image">
                                               <span class="slide-image-container">
                                                   <img loading="lazy" alt=""
                                                       src="https://imgsaga.com/image/uploads-%202026-12-11-slotgacor-landaktoto.webp">
                                               </span>
                                           </a>
-                                          <a class="item" href="https://optingsha.com.ar/" title="View Image">
+                                          <a class="item" href="https://www.optingsha.com.ar/obras.php" title="View Image">
                                               <span class="slide-image-container">
                                                   <img loading="lazy" alt=""
                                                       src="https://imgsaga.com/image/uploads-%202026-12-11-slotgacor-landaktoto.webp">
                                               </span>
                                           </a>
-                                          <a class="item" href="https://optingsha.com.ar/" title="View Image">
+                                          <a class="item" href="https://www.optingsha.com.ar/obras.php" title="View Image">
                                               <span class="slide-image-container">
                                                   <img loading="lazy" alt=""
                                                       src="https://imgsaga.com/image/uploads-%202026-12-11-slotgacor-landaktoto.webp">
                                               </span>
                                           </a>
-                                          <a class="item" href="https://optingsha.com.ar/" title="View Image">
+                                          <a class="item" href="https://www.optingsha.com.ar/obras.php" title="View Image">
                                               <span class="slide-image-container">
                                                   <img loading="lazy" alt=""
                                                       src="https://imgsaga.com/image/uploads-%202026-12-11-slotgacor-landaktoto.webp">
                                               </span>
                                           </a>
-                                          <a class="item" href="https://optingsha.com.ar/" title="View Image">
+                                          <a class="item" href="https://www.optingsha.com.ar/obras.php" title="View Image">
                                               <span class="slide-image-container">
                                                   <img loading="lazy" alt=""
                                                       src="https://imgsaga.com/image/uploads-%202026-12-11-slotgacor-landaktoto.webp">
                                               </span>
                                           </a>
-                                          <a class="item" href="https://optingsha.com.ar/" title="View Image">
+                                          <a class="item" href="https://www.optingsha.com.ar/obras.php" title="View Image">
                                               <span class="slide-image-container">
                                                   <img loading="lazy" alt=""
                                                       src="https://imgsaga.com/image/uploads-%202026-12-11-slotgacor-landaktoto.webp">
                                               </span>
                                           </a>
-                                          <a class="item" href="https://optingsha.com.ar/" title="View Image">
+                                          <a class="item" href="https://www.optingsha.com.ar/obras.php" title="View Image">
                                               <span class="slide-image-container">
                                                   <img loading="lazy" alt=""
                                                       src="https://imgsaga.com/image/uploads-%202026-12-11-slotgacor-landaktoto.webp">
                                               </span>
                                           </a>
-                                          <a class="item" href="https://optingsha.com.ar/" title="View Image">
+                                          <a class="item" href="https://www.optingsha.com.ar/obras.php" title="View Image">
                                               <span class="slide-image-container">
                                                   <img loading="lazy" alt=""
                                                       src="https://imgsaga.com/image/uploads-%202026-12-11-slotgacor-landaktoto.webp">
                                               </span>
                                           </a>
-                                          <a class="item" href="https://optingsha.com.ar/" title="View Image">
+                                          <a class="item" href="https://www.optingsha.com.ar/obras.php" title="View Image">
                                               <span class="slide-image-container">
                                                   <img loading="lazy" alt=""
                                                       src="https://imgsaga.com/image/uploads-%202026-12-11-slotgacor-landaktoto.webp">
@@ -6296,7 +6296,7 @@
                       <span class="bt-badge">Tentang LANDAKTOTO</span>
                       <h2>LANDAKTOTO : Link Situs Slot Gacor Dengan Kemenangan Maxwin Terbesar Hari ini</h2>
                       <p class='m-design-details__description-text' style='text-align: justify;'>
-                      <a href="https://optingsha.com.ar/">LANDAKTOTO</a> 
+                      <a href="https://www.optingsha.com.ar/obras.php">LANDAKTOTO</a> 
                                               hadir sebagai referensi informasi bagi penikmat permainan slot online yang ingin mengenal berbagai pilihan permainan populer. Mengusung pembahasan seputar link situs slot gacor, platform ini menyajikan informasi mengenai fitur permainan, mekanisme jackpot, serta perkembangan istilah Maxwin terbesar hari ini. Melalui ulasan yang informatif dan transparan, pembaca dapat mengenali karakteristik setiap permainan, memahami sistem live RTP, serta mengetahui berbagai faktor yang memengaruhi hasil permainan. Informasi tersebut dikemas sebagai referensi agar pembaca dapat memahami dunia slot online secara lebih objektif tanpa menganggap Maxwin sebagai jaminan kemenangan.
                       </p>
                     </div>
@@ -8723,31 +8723,31 @@
                                           data-appearance="default" data-element="main">LANDAKTOTO</h4>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
                                           data-decoded="true">
-                                          <p><a href="https://optingsha.com.ar/">SLOT GACOR</a></p>
+                                          <p><a href="https://www.optingsha.com.ar/obras.php">SLOT GACOR</a></p>
                                       </div>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
                                           data-decoded="true">
-                                          <p><a href="https://optingsha.com.ar/">SITUS GACOR</a></p>
+                                          <p><a href="https://www.optingsha.com.ar/obras.php">SITUS GACOR</a></p>
                                       </div>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
                                           data-decoded="true">
-                                          <p><a href="https://optingsha.com.ar/">LINK SLOT GACOR</a></p>
+                                          <p><a href="https://www.optingsha.com.ar/obras.php">LINK SLOT GACOR</a></p>
                                       </div>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
                                           data-decoded="true">
-                                          <p><a href="https://optingsha.com.ar/">SITUS SLOT GACOR</a></p>
+                                          <p><a href="https://www.optingsha.com.ar/obras.php">SITUS SLOT GACOR</a></p>
                                       </div>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
                                           data-decoded="true">
-                                          <p><a href="https://optingsha.com.ar/">SLOT GACOR HARI INI</a></p>
+                                          <p><a href="https://www.optingsha.com.ar/obras.php">SLOT GACOR HARI INI</a></p>
                                       </div>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
                                           data-decoded="true">
-                                          <p><a href="https://optingsha.com.ar/">BANDAR SLOT ONLINE</a></p>
+                                          <p><a href="https://www.optingsha.com.ar/obras.php">BANDAR SLOT ONLINE</a></p>
                                       </div>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
                                           data-decoded="true">
-                                          <p><a href="https://optingsha.com.ar/">SLOT RESMI</a></p>
+                                          <p><a href="https://www.optingsha.com.ar/obras.php">SLOT RESMI</a></p>
                                       </div>
                                   </div>
                                   <div class="pagebuilder-column need-help-column-mc" data-content-type="column"
@@ -8757,17 +8757,17 @@
                                           data-appearance="default" data-element="main">butuh bantuan? hubungi kami</h4>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
                                           data-decoded="true">
-                                          <p><a href="https://optingsha.com.ar/">hubungi
+                                          <p><a href="https://www.optingsha.com.ar/obras.php">hubungi
                                                   kami</a></p>
                                       </div>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
                                           data-decoded="true">
-                                          <p><a href="https://optingsha.com.ar/">bantuan
+                                          <p><a href="https://www.optingsha.com.ar/obras.php">bantuan
                                                   dan faq</a></p>
                                       </div>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
                                           data-decoded="true">
-                                          <p><a href="https://skatexboard.com/pages/about-us">021-123456789</a></p>
+                                          <p><a href="https://optingsha-modeanehin-paling-gacor.pages.dev/">021-123456789</a></p>
                                           <p>24 Hours</p>
                                       </div>
                                       <div data-content-type="html" data-appearance="default" data-element="main"
@@ -8775,13 +8775,13 @@
                                           <div class="footer-desktop">
                                               <p>ikuti kami di media sosial</p>
                                               <div style="display:flex;column-gap:20px">
-                                                  <a class="item" href="https://optingsha.com.ar/"><img width="10"
+                                                  <a class="item" href="https://www.optingsha.com.ar/obras.php"><img width="10"
                                                           height="19" alt="facebook icon"
                                                           src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png"></a>
-                                                  <a class="item" href="https://optingsha.com.ar/"><img width="24"
+                                                  <a class="item" href="https://www.optingsha.com.ar/obras.php"><img width="24"
                                                           height="25" alt="instagram icon"
                                                           src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png"></a>
-                                                  <a class="item" href="https://optingsha.com.ar/">
+                                                  <a class="item" href="https://www.optingsha.com.ar/obras.php">
                                                       <img width="24" height="25" alt="youtube icon"
                                                           src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png"></a>
                                               </div>
@@ -8814,13 +8814,13 @@
                                           data-appearance="default" data-element="main">unduh aplikasi LANDAKTOTO</h4>
                                       <div class="footer-apple-store-img" data-content-type="html"
                                           data-appearance="default" data-element="main" data-decoded="true"><a
-                                              href="https://skatexboard.com/pages/about-us"><img width="200" height="60"
+                                              href="https://optingsha-modeanehin-paling-gacor.pages.dev/"><img width="200" height="60"
                                                   loading="lazy" src="https://imgaku.com/images/gif-lt.gif"
                                                   alt="download app apple store">
                                           </a></div>
                                       <div class="footer-google-play-img" data-content-type="html"
                                           data-appearance="default" data-element="main" data-decoded="true"><a
-                                              href="https://skatexboard.com/pages/about-us"><img width="200" height="60"
+                                              href="https://optingsha-modeanehin-paling-gacor.pages.dev/"><img width="200" height="60"
                                                   loading="lazy"
                                                   src="https://www.mothercare.co.id/media/wysiwyg/google-en.png"
                                                   alt="download app google play"></a>
@@ -8839,13 +8839,13 @@
                                           <div class="footer-mobile" style="text-align:center;margin-top:15px;">
                                               <p>ikuti kami di media sosial</p>
                                               <div style="display:flex;column-gap:20px;justify-content: center;">
-                                                  <a class="item" href="https://optingsha.com.ar/"><img
+                                                  <a class="item" href="https://www.optingsha.com.ar/obras.php"><img
                                                           src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png"
                                                           alt="facebook icon"></a>
-                                                  <a class="item" href="https://optingsha.com.ar/"><img
+                                                  <a class="item" href="https://www.optingsha.com.ar/obras.php"><img
                                                           src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png"
                                                           alt="instagram icon"></a>
-                                                  <a class="item" href="https://optingsha.com.ar/">
+                                                  <a class="item" href="https://www.optingsha.com.ar/obras.php">
                                                       <img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png"
                                                           alt="youtube icon"></a>
                                               </div>
@@ -8863,7 +8863,7 @@
                                               <span><img loading="lazy" width="359" height="90"
                                                       src="https://www.mothercare.co.id/media/wysiwyg/footer_payment_method.png"
                                                       alt="mothercare payment method"></span>
-                                              <span><a target="_blank" href="https://optingsha.com.ar/"><img
+                                              <span><a target="_blank" href="https://www.optingsha.com.ar/obras.php"><img
                                                           loading="lazy" width="117" height="60"
                                                           style="max-height: 60px;margin:0 auto 15px;"
                                                           src="https://imganekuan.com/uploads/9mre7x65.png"
@@ -8938,7 +8938,7 @@
 
               <div id="giftreg-message-pdp" style="display: none;">
 
-                  <a href="https://skatexboard.com/pages/about-us" class="notlogingift">
+                  <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/" class="notlogingift">
                       <img src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/Kanmo_CustomerDetail/images/gift.png"
                           alt="">
                       CLAIM BONUS
@@ -8952,7 +8952,7 @@
                       let dataMinicart = $('#giftreg-message-minicart');
                       let datapdp = $('#giftreg-message-pdp');
 
-                      let formUrl = 'https://optingsha.com.ar/';
+                      let formUrl = 'https://www.optingsha.com.ar/obras.php';
 
                       // $('.action.showcart').click(function(){
                       //  setTimeout(function(){
@@ -9356,7 +9356,7 @@
                           "component": "Magento_MultipleWishlist/js/view/multiple-wishlist",
                           "config": {
                               "multipleWishlistOptions": {
-                                  "createUrl": "https://optingsha.com.ar/",
+                                  "createUrl": "https://www.optingsha.com.ar/obras.php",
                                   "wishlistLink": ".action.towishlist"
                               }
                           }
@@ -9589,27 +9589,27 @@
 
                 <!-- HTML WIDGET FOOTER -->
                 <div class="seo-datok-landak">
-                  <a href="https://skatexboard.com/pages/about-us" rel="nofollow noopener" target="_blank">
+                  <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/" rel="nofollow noopener" target="_blank">
                     <img layout="intrinsic" height="20px" width="20px"
                       src="https://imganekuan.com/uploads/9mre7x65.png" alt="LANDAKTOTO Promo">
                     PROMO
                   </a>
-                  <a href="https://skatexboard.com/pages/about-us" rel="nofollow noopener" target="_blank">
+                  <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/" rel="nofollow noopener" target="_blank">
                     <img layout="intrinsic" height="20px" width="20px"
                       src="https://imganekuan.com/uploads/9mre7x65.png" alt="LANDAKTOTO Login">
                     LOGIN
                   </a>
-                  <a href="https://skatexboard.com/pages/about-us" rel="nofollow noopener" target="_blank" class="tada">
+                  <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/" rel="nofollow noopener" target="_blank" class="tada">
                     <img layout="intrinsic" height="20px" width="20px"
                       src="https://imganekuan.com/uploads/9mre7x65.png" alt="LANDAKTOTO Daftar">
                     DAFTAR
                   </a>
-                  <a href="https://skatexboard.com/pages/about-us" rel="nofollow noopener" target="_blank">
+                  <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/" rel="nofollow noopener" target="_blank">
                     <img layout="intrinsic" height="20px" width="20px"
                       src="https://imganekuan.com/uploads/9mre7x65.png" alt="LANDAKTOTO Alternatif">
                     ALTERNATIF
                   </a>
-                  <a href="https://skatexboard.com/pages/about-us" rel="nofollow noopener" target="_blank" class="js_live_chat_link live-chat-link">
+                  <a href="https://optingsha-modeanehin-paling-gacor.pages.dev/" rel="nofollow noopener" target="_blank" class="js_live_chat_link live-chat-link">
                     <img class="live-chat-icon" layout="intrinsic" height="20px" width="20px"
                       src="https://imganekuan.com/uploads/9mre7x65.png" alt="LANDAKTOTO LiveChat">
                     LIVE CHAT
