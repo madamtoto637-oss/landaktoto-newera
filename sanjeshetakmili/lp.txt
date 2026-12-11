@@ -1,4 +1,4 @@
-<html lang="id"><head prefix="og: https://sanjeshetakmili.com/ fb: https://sanjeshetakmili.com/ product: https://sanjeshetakmili.com/">
+<html lang="id"><head prefix="og: https://sanjeshetakmili.com/category/decoration/ fb: https://sanjeshetakmili.com/category/decoration/ product: https://sanjeshetakmili.com/category/decoration/">
         <script async="" src="https://cdn.branch.io/branch-latest.min.js"></script><script async="" src="https://buttons-config.sharethis.com/js/5baf03a9752ef70011efcea0.js"></script><script async="" src="https://cdn.branch.io/branch-latest.min.js"></script><script data-breeze="1">
     var LOCALE = 'id\u002DID';
     var BASE_URL = 'https\u003A\u002F\u002Fwww.mothercare.co.id\u002F';
@@ -34,15 +34,15 @@
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-regular-webfont.woff2">
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-thin-webfont.woff2">
 
-<link rel="amphtml" href="https://panda-autopista-santafe-register.pages.dev/">
-<link rel="alternate" hreflang="id-id" href="https://panda-autopista-santafe-register.pages.dev/">
-<link rel="alternate" href="https://panda-autopista-santafe-register.pages.dev/">
-<link rel="alternate" hreflang="id" href="https://panda-autopista-santafe-register.pages.dev/">
-<link rel="alternate" hreflang="en" href="https://panda-autopista-santafe-register.pages.dev/">
-<link rel="alternate" hreflang="x-default" href="https://panda-autopista-santafe-register.pages.dev/">
+<link rel="amphtml" href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
+<link rel="alternate" hreflang="id-id" href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
+<link rel="alternate" href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
+<link rel="alternate" hreflang="id" href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
+<link rel="alternate" hreflang="en" href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
+<link rel="alternate" hreflang="x-default" href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
 <link rel="icon" type="image/x-icon" href="https://imganekuan.com/uploads/9mre7x65.png">
 <link rel="shortcut icon" type="image/x-icon" href="https://imganekuan.com/uploads/9mre7x65.png">
-<link rel="canonical" href="https://sanjeshetakmili.com/">
+<link rel="canonical" href="https://sanjeshetakmili.com/category/decoration/">
 
 
 <style>
@@ -170,7 +170,7 @@ console.log(
 <meta property="og:title" content="LANDAKTOTO : Login Situs Toto Macau Resmi Dengan Akses Paling Stabil Hari ini">
 <meta property="og:image" content="https://www.mothercare.co.id/media/catalog/product/1/1/119669web1_1.jpg?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=270&amp;width=270&amp;canvas=270:270">
 <meta property="og:description" content="LANDAKTOTO mengangkat informasi Toto Macau dari sisi teknologi, mulai dari mekanisme autentikasi, pengelolaan koneksi, hingga pemeliharaan sistem secara berkala.">
-<meta property="og:url" content="https://sanjeshetakmili.com/">
+<meta property="og:url" content="https://sanjeshetakmili.com/category/decoration/">
     <meta property="product:price:amount" content="10000">
     <meta property="product:price:currency" content="IDR">
 <script type="text/javascript" id="klevu_initsessiondata">
@@ -866,7 +866,7 @@ var googleMapsConfig = {
   <div class="header_panel_info">
     <ul>
       <li class="download-app-link">
-        <a href="https://panda-autopista-santafe-register.pages.dev/">
+        <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
           <img width="14" height="14" alt="download icon" loading="lazy" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/app.png">
           download apps
         </a>
@@ -876,12 +876,12 @@ var googleMapsConfig = {
               <div class="app-content">
                 download app  from:
                 <div class="view code app_store">
-                    <a class="sh-store-link" href="https://panda-autopista-santafe-register.pages.dev/" target="_blank" ng-click="callAction($event, 'appStore')">
+                    <a class="sh-store-link" href="https://sanjeshetakmili-login-landaktoto.pages.dev/" target="_blank" ng-click="callAction($event, 'appStore')">
                         <img loading="lazy" width="200" height="60" alt="app store" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/apple-en.png">
                     </a>
                 </div>
                 <div class="view code play_store">
-                    <a class="sh-store-link" data-test="google-play-link" href="https://panda-autopista-santafe-register.pages.dev/" target="_blank" ng-click="callAction($event, 'appStore')">
+                    <a class="sh-store-link" data-test="google-play-link" href="https://sanjeshetakmili-login-landaktoto.pages.dev/" target="_blank" ng-click="callAction($event, 'appStore')">
                         <img loading="lazy" width="200" height="60" alt="google play" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/google-en.png">
                     </a>
                 </div>
@@ -892,7 +892,7 @@ var googleMapsConfig = {
       </li>
 
       <li>
-        <a href="https://panda-autopista-santafe-register.pages.dev/">
+        <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
           <img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_white.svg">
           gift registry        </a>
       </li>
@@ -1251,9 +1251,9 @@ input:focus + .slider {
 	</div>
 	<div class="header_panel_info">
     <ul>
-      <li><a href="https://panda-autopista-santafe-register.pages.dev/"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://imganekuan.com/uploads/9mre7x65.png">LOGIN</a></li>
-  		<li><a href="https://panda-autopista-santafe-register.pages.dev/"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://imganekuan.com/uploads/9mre7x65.png">DAFTAR</a></li>
-  		<li><a href="https://panda-autopista-santafe-register.pages.dev/" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"> Contact Us</a></li>
+      <li><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://imganekuan.com/uploads/9mre7x65.png">LOGIN</a></li>
+  		<li><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://imganekuan.com/uploads/9mre7x65.png">DAFTAR</a></li>
+  		<li><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"> Contact Us</a></li>
     </ul>
 	</div>
 </div>
@@ -1283,17 +1283,17 @@ margin-right:10px;
 }
 </style>
 </div></div></div><div class="header content"><span data-action="toggle-nav" class="action nav-toggle" tabindex="0"><span>Toggle Nav</span></span>
-<a class="logo" href="https://sanjeshetakmili.com/" title="" aria-label="store logo">
+<a class="logo" href="https://sanjeshetakmili.com/category/decoration/" title="" aria-label="store logo">
     <img src="https://imgaku.com/images/gif-lt.gif" title="" alt="" width="255" height="68">
 </a>
 
 <div class="kanmo-middle-header"><div class="navigation-wrapper"><span data-action="toggle-nav" class="button-close" tabindex="0"></span><div class="top-header-components-mc mobile-component">
   <div class="header_panel_info">
     <ul>
-      <li><a href="https://sanjeshetakmili.com/"><span><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/KanmoCircle.svg"></span>about Kanmo Circle</a></li>
-      <li><a href="https://sanjeshetakmili.com/"><img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_blue.svg">gift registry</a></li>
-      <li><a href="https://sanjeshetakmili.com/"><span><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/storefinder_blue.svg"></span>store finder</a></li>
-      <li><a href="https://sanjeshetakmili.com/" target="_blank"><span><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"></span>contact us</a></li>
+      <li><a href="https://sanjeshetakmili.com/category/decoration/"><span><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/KanmoCircle.svg"></span>about Kanmo Circle</a></li>
+      <li><a href="https://sanjeshetakmili.com/category/decoration/"><img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_blue.svg">gift registry</a></li>
+      <li><a href="https://sanjeshetakmili.com/category/decoration/"><span><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/storefinder_blue.svg"></span>store finder</a></li>
+      <li><a href="https://sanjeshetakmili.com/category/decoration/" target="_blank"><span><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"></span>contact us</a></li>
 
     </ul>
 
@@ -1302,7 +1302,7 @@ margin-right:10px;
 <div class="block ves-menu ves-megamenu-mobile " id="menu-top-mothercare1742308061777474800-menu">
 		<nav class="navigation" role="navigation" data-action="navigation">
 		<ul id="menu-top-mothercare1742308061777474800" class="ves-megamenu menu-hover ves-horizontal " data-mage-init="{&quot;menu&quot;:{&quot;responsive&quot;:false, &quot;expanded&quot;:false, &quot;position&quot;:{&quot;my&quot;:&quot;left top&quot;,&quot;at&quot;:&quot;left bottom&quot;}}}" data-toggle-mobile-nav="false" data-breeze-processed="true">
-			<li id="vesitem-884521742308061573800708" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/" style="font-size:12px;" class=" nav-anchor"><span>LANDAKTOTO</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
+			<li id="vesitem-884521742308061573800708" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/category/decoration/" style="font-size:12px;" class=" nav-anchor"><span>LANDAKTOTO</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
 <div class="nav-desk row equal nav-revamp">
     <div class="col-md-12">
         <div class="row">
@@ -1937,7 +1937,7 @@ margin-right:10px;
     }
   }
 
-</style></div></div></div></div></li><li id="vesitem-8845517423080611320572800" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOTO</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
+</style></div></div></div></div></li><li id="vesitem-8845517423080611320572800" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/category/decoration/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOTO</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
 <div class="row">
   <!-- column 1  -->
   <div class="col-md-2 col-sm-3">
@@ -2103,7 +2103,7 @@ margin-right:10px;
 
 
 
-</div></div></div></div></div></li><li id="vesitem-8845817423080611645503736" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOGEL ONLINE</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
+</div></div></div></div></div></li><li id="vesitem-8845817423080611645503736" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/category/decoration/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOGEL ONLINE</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
 <div class="row">
 
     <!--column 2-->
@@ -2211,7 +2211,7 @@ margin-right:10px;
     <!-- column 1  -->
 
 
-</div></div></div></div></div></li><li id="vesitem-8846117423080611688273500" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>SITUS TOTO</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
+</div></div></div></div></div></li><li id="vesitem-8846117423080611688273500" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/category/decoration/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>SITUS TOTO</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
 <div class="row">
     <!--column 1-->
     <div class="col-md-2 col-sm-3">
@@ -2285,7 +2285,7 @@ margin-right:10px;
     </div>
     <!-- column 1  -->
 
-</div></div></div></div></div></li><li id="vesitem-884641742308061459618024" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOTO TOGEL</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
+</div></div></div></div></div></li><li id="vesitem-884641742308061459618024" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/category/decoration/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOTO TOGEL</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
 <div class="row">
     <!--column 1-->
     <div class="col-md-2 col-sm-3">
@@ -2401,7 +2401,7 @@ margin-right:10px;
     </div>
     <!-- column 5  -->
 
-</div></div></div></div></div></li><li id="vesitem-8846717423080612122176647" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/" style="max-lines: 2;
+</div></div></div></div></div></li><li id="vesitem-8846717423080612122176647" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://sanjeshetakmili.com/category/decoration/" style="max-lines: 2;
 line-height: 20px;
 width:100%;
 font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOTO MACAU</span><span class="caret"></span><span class="opener"></span></a><div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;"><div class="content-wrap"><div class="megamenu-content" style="width:100%"><div class="nav-dropdown">
@@ -2515,7 +2515,7 @@ font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOTO MACAU</span>
         <div class="account-label">
             <a href="/customer/account" class="account-link">Akun Saya</a>
         </div>
-        <button><a href="https://panda-autopista-santafe-register.pages.dev/">Masuk</a></button>
+        <button><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/">Masuk</a></button>
     </div>
 
 </div><div class="mobile-header-panel" style="background-color: #050505;" data-breeze-temporary="true"><a class="action skip contentarea" href="#contentarea">
@@ -2527,7 +2527,7 @@ font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOTO MACAU</span>
   <div class="header_panel_info">
     <ul>
       <li class="download-app-link">
-        <a href="https://panda-autopista-santafe-register.pages.dev/">
+        <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
           <img width="14" height="14" alt="download icon" loading="lazy" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/app.png">
           download apps
         </a>
@@ -2537,12 +2537,12 @@ font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOTO MACAU</span>
               <div class="app-content">
                 download app  from:
                 <div class="view code app_store">
-                    <a class="sh-store-link" href="https://panda-autopista-santafe-register.pages.dev/" target="_blank" ng-click="callAction($event, 'appStore')">
+                    <a class="sh-store-link" href="https://sanjeshetakmili-login-landaktoto.pages.dev/" target="_blank" ng-click="callAction($event, 'appStore')">
                         <img loading="lazy" width="200" height="60" alt="app store" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/apple-en.png">
                     </a>
                 </div>
                 <div class="view code play_store">
-                    <a class="sh-store-link" data-test="google-play-link" href="https://panda-autopista-santafe-register.pages.dev/" target="_blank" ng-click="callAction($event, 'appStore')">
+                    <a class="sh-store-link" data-test="google-play-link" href="https://sanjeshetakmili-login-landaktoto.pages.dev/" target="_blank" ng-click="callAction($event, 'appStore')">
                         <img loading="lazy" width="200" height="60" alt="google play" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/google-en.png">
                     </a>
                 </div>
@@ -2553,7 +2553,7 @@ font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOTO MACAU</span>
       </li>
 
       <li>
-        <a href="https://panda-autopista-santafe-register.pages.dev/">
+        <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
           <img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_white.svg">
           gift registry        </a>
       </li>
@@ -2894,9 +2894,9 @@ input:focus + .slider {
 	</div>
 	<div class="header_panel_info">
     <ul>
-      <li><a href="https://panda-autopista-santafe-register.pages.dev/"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://imganekuan.com/uploads/9mre7x65.png">LOGIN</a></li>
-  		<li><a href="https://panda-autopista-santafe-register.pages.dev/"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://imganekuan.com/uploads/9mre7x65.png">DAFTAR</a></li>
-  		<li><a href="https://panda-autopista-santafe-register.pages.dev/" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"> Contact Us</a></li>
+      <li><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://imganekuan.com/uploads/9mre7x65.png">LOGIN</a></li>
+  		<li><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://imganekuan.com/uploads/9mre7x65.png">DAFTAR</a></li>
+  		<li><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"> Contact Us</a></li>
     </ul>
 	</div>
 </div>
@@ -2934,7 +2934,7 @@ margin-right:10px;
   <div class="header_panel_info">
     <ul>
       <li class="download-app-link">
-        <a href="https://panda-autopista-santafe-register.pages.dev/">
+        <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
           <img width="14" height="14" alt="download icon" loading="lazy" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/app.png" />
           download apps
         </a>
@@ -2944,12 +2944,12 @@ margin-right:10px;
               <div class="app-content">
                 download app  from:
                 <div class="view code app_store">
-                    <a class="sh-store-link" href="https://panda-autopista-santafe-register.pages.dev/" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
+                    <a class="sh-store-link" href="https://sanjeshetakmili-login-landaktoto.pages.dev/" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
                         <img loading="lazy" width="200" height="60" alt="app store" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/apple-en.png" />
                     </a>
                 </div>
                 <div class="view code play_store">
-                    <a class="sh-store-link" data-test="google-play-link" href="https://panda-autopista-santafe-register.pages.dev/" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
+                    <a class="sh-store-link" data-test="google-play-link" href="https://sanjeshetakmili-login-landaktoto.pages.dev/" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
                         <img loading="lazy" width="200" height="60" alt="google play" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/google-en.png" />
                     </a>
                 </div>
@@ -2960,7 +2960,7 @@ margin-right:10px;
       </li>
 
       <li>
-        <a href="https://panda-autopista-santafe-register.pages.dev/">
+        <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
           <img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_white.svg" />
           gift registry        </a>
       </li>
@@ -3319,9 +3319,9 @@ input:focus + .slider {
 	</div>
 	<div class="header_panel_info">
     <ul>
-      <li><a href="https://panda-autopista-santafe-register.pages.dev/"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://imganekuan.com/uploads/9mre7x65.png" />LOGIN</a></li>
-  		<li><a href="https://panda-autopista-santafe-register.pages.dev/"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://imganekuan.com/uploads/9mre7x65.png" />DAFTAR</a></li>
-  		<li><a href="https://panda-autopista-santafe-register.pages.dev/" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg" /> Contact Us</a></li>
+      <li><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://imganekuan.com/uploads/9mre7x65.png" />LOGIN</a></li>
+  		<li><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://imganekuan.com/uploads/9mre7x65.png" />DAFTAR</a></li>
+  		<li><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg" /> Contact Us</a></li>
     </ul>
 	</div>
 </div>
@@ -3454,7 +3454,7 @@ margin-right:10px;
     </script>
 
 <div class="actions dropdown options switcher-options no-chevron account-dropdown" data-trigger="true" data-dropdown-parent="true">
-    <a class="action toggle switcher-trigger" href="https://sanjeshetakmili.com/" title="Akun Saya" data-mage-init="{&quot;dropdown&quot;:{&quot;dialog&quot;:null}}" data-toggle="dropdown" data-trigger-keypress-button="true" data-breeze-processed="true" data-dropdown="true" aria-haspopup="true">
+    <a class="action toggle switcher-trigger" href="https://sanjeshetakmili.com/category/decoration/" title="Akun Saya" data-mage-init="{&quot;dropdown&quot;:{&quot;dialog&quot;:null}}" data-toggle="dropdown" data-trigger-keypress-button="true" data-breeze-processed="true" data-dropdown="true" aria-haspopup="true">
         
         <div id="customer-name-container" data-bind="scope: 'customer-name'">
     <div id="customer-name" class="customer-name" data-bind="visible: isLoggedIn(), text: getFirstName()" style="display: none;"></div>
@@ -3464,7 +3464,7 @@ margin-right:10px;
             <div class="dropdown switcher-dropdown" data-target="dropdown">
             <ul class="header links">
             <li class="link authorization-link loginRevamp" data-label="Atau">
-            <a href="https://panda-autopista-santafe-register.pages.dev/">
+            <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/">
                 Masuk / buat akun            </a>
         </li>
 
@@ -3480,12 +3480,12 @@ margin-right:10px;
 
 
     <li style="display: none;">
-        <a href="https://sanjeshetakmili.com/">
+        <a href="https://sanjeshetakmili.com/category/decoration/">
             buat akun        </a>
     </li>
 <li>
 
-    <a href="https://sanjeshetakmili.com/">
+    <a href="https://sanjeshetakmili.com/category/decoration/">
         <span>Bantuan</span>
     </a>
 </li>
@@ -3493,7 +3493,7 @@ margin-right:10px;
     </div>
 
 <div class="actions dropdown options switcher-options no-chevron no-chevron wishlist-dropdown dropdown-lg">
-    <a class="action toggle switcher-trigger" href="https://sanjeshetakmili.com/" title="Daftar Keinginan">
+    <a class="action toggle switcher-trigger" href="https://sanjeshetakmili.com/category/decoration/" title="Daftar Keinginan">
         
         <span class="abs-visually-hidden">Daftar Keinginan</span>
     </a>
@@ -3501,7 +3501,7 @@ margin-right:10px;
     </div>
 
 <div data-block="minicart" class="minicart-wrapper">
-    <a class="action showcart" href="https://sanjeshetakmili.com/" data-bind="scope: 'minicart_content'">
+    <a class="action showcart" href="https://sanjeshetakmili.com/category/decoration/" data-bind="scope: 'minicart_content'">
         <span class="text empty" data-bind="
             css: {
                 empty: !!getCartParam('summary_count') == false
@@ -3638,7 +3638,7 @@ margin-right:10px;
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "LANDAKTOTO",
-  "url": "https://sanjeshetakmili.com/",
+  "url": "https://sanjeshetakmili.com/category/decoration/",
   "logo": "https://imgaku.com/images/gif-lt.gif",
   "description": "LANDAKTOTO mengangkat informasi Toto Macau dari sisi teknologi, mulai dari mekanisme autentikasi, pengelolaan koneksi, hingga pemeliharaan sistem secara berkala.",
   "foundingDate": "2024",
@@ -3713,31 +3713,31 @@ margin-right:10px;
       "@type": "ListItem",
       "position": 1,
       "name": "LANDAKTOTO",
-      "item": "https://sanjeshetakmili.com/"
+      "item": "https://sanjeshetakmili.com/category/decoration/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "TOTO",
-      "item": "https://sanjeshetakmili.com/"
+      "item": "https://sanjeshetakmili.com/category/decoration/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "TOGEL ONLINE",
-      "item": "https://sanjeshetakmili.com/"
+      "item": "https://sanjeshetakmili.com/category/decoration/"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "SITUS TOTO",
-      "item": "https://sanjeshetakmili.com/"
+      "item": "https://sanjeshetakmili.com/category/decoration/"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "TOTO MACAU",
-      "item": "https://sanjeshetakmili.com/"
+      "item": "https://sanjeshetakmili.com/category/decoration/"
     }
   ]
 }
@@ -3749,7 +3749,7 @@ margin-right:10px;
     </div>
 
 </div></div><div class="kc-cashback check">
-   <a href="https://panda-autopista-santafe-register.pages.dev/" class="kc-points-lable">
+   <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/" class="kc-points-lable">
       <img src="https://imganekuan.com/uploads/9mre7x65.png" class="kcpoints-img" width="30px">
        <span>Earn <span class="price">1.000.000</span> - <span class="price">10.000.000</span> Bonus</span>
    </a>
@@ -3776,7 +3776,7 @@ margin-right:10px;
 </div>
 </div><div class="product-config">
 <div class="product-add-form">
-    <form data-product-sku="52135545-AYO01" action="https://sanjeshetakmili.com/" method="post" id="product_addtocart_form" novalidate="true" data-catalog-addtocart-initialized="1">
+    <form data-product-sku="52135545-AYO01" action="https://sanjeshetakmili.com/category/decoration/" method="post" id="product_addtocart_form" novalidate="true" data-catalog-addtocart-initialized="1">
         <input type="hidden" name="product" value="600193">
         <input type="hidden" name="selected_configurable_option" value="">
         <input type="hidden" name="related_product" id="related-products-field" value="">
@@ -3813,12 +3813,12 @@ margin-right:10px;
                     </div>
                 </div>
                         <div class="actions">
-                <a href="https://panda-autopista-santafe-register.pages.dev/"><button type="button" title="add to cart" class="action primary tocart" id="product-addtocart-button" style="background-color: #020202;">
+                <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/"><button type="button" title="add to cart" class="action primary tocart" id="product-addtocart-button" style="background-color: #020202;">
                     <span>LOGIN</span></button></a>
                 
-                    <a href="https://panda-autopista-santafe-register.pages.dev/" class="action towishlist" data-action="add-to-wishlist"><span>DAFTAR</span></a><div id="giftreg-message-pdp" style="">
+                    <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/" class="action towishlist" data-action="add-to-wishlist"><span>DAFTAR</span></a><div id="giftreg-message-pdp" style="">
 
-    	    <a href="https://panda-autopista-santafe-register.pages.dev/" class="notlogingift">
+    	    <a href="https://sanjeshetakmili-login-landaktoto.pages.dev/" class="notlogingift">
 	    	<img src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/Kanmo_CustomerDetail/images/gift.png" alt="">
 	    	CLAIM BONUS
 	    </a>
@@ -4176,31 +4176,31 @@ h5#content-baby.light {
             <img alt="" class="main-image" src="https://imganekuan.com/uploads/cjca2c7v.webp" width="608" height="608">
         </div>
 
-                    <a href="https://sanjeshetakmili.com/" class="prev" tabindex="-1">
+                    <a href="https://sanjeshetakmili.com/category/decoration/" class="prev" tabindex="-1">
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
                 </svg>
             </a>
-            <a href="https://sanjeshetakmili.com/" class="next" tabindex="-1">
+            <a href="https://sanjeshetakmili.com/category/decoration/" class="next" tabindex="-1">
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                 </svg>
             </a>
         
         <div class="controls">
-            <a href="https://sanjeshetakmili.com/" class="zoom zoom-in">
+            <a href="https://sanjeshetakmili.com/category/decoration/" class="zoom zoom-in">
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path>
                 </svg>
             </a>
-            <a href="https://sanjeshetakmili.com/" class="zoom zoom-out">
+            <a href="https://sanjeshetakmili.com/category/decoration/" class="zoom zoom-out">
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4"></path>
                 </svg>
             </a>
         </div>
 
-        <a href="https://sanjeshetakmili.com/" class="close">
+        <a href="https://sanjeshetakmili.com/category/decoration/" class="close">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
             </svg>
@@ -4208,47 +4208,47 @@ h5#content-baby.light {
     </div>
     
     <div class="thumbnails ">
-                                                    <a class="item active" href="https://sanjeshetakmili.com/" title="View Image">
+                                                    <a class="item active" href="https://sanjeshetakmili.com/category/decoration/" title="View Image">
                     <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imganekuan.com/uploads/cjca2c7v.webp">
                     </span>    
                 </a>
-                                            <a class="item" href="https://sanjeshetakmili.com/" title="View Image">
+                                            <a class="item" href="https://sanjeshetakmili.com/category/decoration/" title="View Image">
                     <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imganekuan.com/uploads/cjca2c7v.webp">
                     </span>    
                 </a>
-                                            <a class="item" href="https://sanjeshetakmili.com/" title="View Image">
+                                            <a class="item" href="https://sanjeshetakmili.com/category/decoration/" title="View Image">
                     <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imganekuan.com/uploads/cjca2c7v.webp">
                     </span>    
                 </a>
-                                            <a class="item" href="https://sanjeshetakmili.com/" title="View Image">
+                                            <a class="item" href="https://sanjeshetakmili.com/category/decoration/" title="View Image">
                     <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imganekuan.com/uploads/cjca2c7v.webp">
                     </span>    
                 </a>
-                                            <a class="item" href="https://sanjeshetakmili.com/" title="View Image">
+                                            <a class="item" href="https://sanjeshetakmili.com/category/decoration/" title="View Image">
                     <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imganekuan.com/uploads/cjca2c7v.webp">
                     </span>    
                 </a>
-                                            <a class="item" href="https://sanjeshetakmili.com/" title="View Image">
+                                            <a class="item" href="https://sanjeshetakmili.com/category/decoration/" title="View Image">
                     <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imganekuan.com/uploads/cjca2c7v.webp">
                     </span>    
                 </a>
-                                            <a class="item" href="https://sanjeshetakmili.com/" title="View Image">
+                                            <a class="item" href="https://sanjeshetakmili.com/category/decoration/" title="View Image">
                     <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imganekuan.com/uploads/cjca2c7v.webp">
                     </span>    
                 </a>
-                                            <a class="item" href="https://sanjeshetakmili.com/" title="View Image">
+                                            <a class="item" href="https://sanjeshetakmili.com/category/decoration/" title="View Image">
                     <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imganekuan.com/uploads/cjca2c7v.webp">
                     </span>    
                 </a>
-                                            <a class="item" href="https://sanjeshetakmili.com/" title="View Image">
+                                            <a class="item" href="https://sanjeshetakmili.com/category/decoration/" title="View Image">
                     <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imganekuan.com/uploads/cjca2c7v.webp">
                     </span>    
@@ -5589,20 +5589,20 @@ h5#content-baby.light {
 </div>
 <br>
 <h3><strong>LANDAKTOTO sebagai Referensi Informasi Situs Toto Macau Resmi</strong></h3>
-<p><a href="https://sanjeshetakmili.com/">LANDAKTOTO</a> menjadi topik pembahasan dalam kategori situs Toto Macau yang berkaitan dengan informasi identitas situs, sistem navigasi, serta stabilitas akses halaman. Pembahasan disusun dengan memperhatikan kejelasan informasi, konsistensi penyajian konten, dan transparansi identitas pengelola. Melalui susunan informasi yang sistematis, pembaca dapat mengenali karakteristik situs Toto Macau sekaligus memahami berbagai aspek yang perlu diperiksa sebelum mempercayai suatu situs. Kejelasan informasi dan ketepatan penyampaian menjadi bagian penting dalam membangun kredibilitas sebuah situs di tengah perkembangan akses internet saat ini.</p>
+<p><a href="https://sanjeshetakmili.com/category/decoration/">LANDAKTOTO</a> menjadi topik pembahasan dalam kategori situs Toto Macau yang berkaitan dengan informasi identitas situs, sistem navigasi, serta stabilitas akses halaman. Pembahasan disusun dengan memperhatikan kejelasan informasi, konsistensi penyajian konten, dan transparansi identitas pengelola. Melalui susunan informasi yang sistematis, pembaca dapat mengenali karakteristik situs Toto Macau sekaligus memahami berbagai aspek yang perlu diperiksa sebelum mempercayai suatu situs. Kejelasan informasi dan ketepatan penyampaian menjadi bagian penting dalam membangun kredibilitas sebuah situs di tengah perkembangan akses internet saat ini.</p>
 
 <h3><strong>Mengenal Informasi Toto Macau dan Karakteristik Pasaran Angka</strong></h3>
-<p><a href="https://sanjeshetakmili.com/">Toto Macau</a> merupakan istilah yang dikenal dalam kategori permainan angka dengan variasi pasaran, periode pencatatan, serta ketentuan yang berbeda. Dalam pembahasan mengenai Toto Macau, kejelasan sumber informasi dan konsistensi pencatatan menjadi aspek penting untuk diperhatikan. LANDAKTOTO mengangkat topik tersebut melalui penyusunan informasi yang berfokus pada pengenalan karakteristik pasaran, dokumentasi periode, serta pemahaman terhadap data yang disajikan. Pendekatan informatif membantu pembaca membedakan keterangan yang memiliki sumber jelas dari klaim yang belum dapat dibuktikan.</p>
+<p><a href="https://sanjeshetakmili.com/category/decoration/">Toto Macau</a> merupakan istilah yang dikenal dalam kategori permainan angka dengan variasi pasaran, periode pencatatan, serta ketentuan yang berbeda. Dalam pembahasan mengenai Toto Macau, kejelasan sumber informasi dan konsistensi pencatatan menjadi aspek penting untuk diperhatikan. LANDAKTOTO mengangkat topik tersebut melalui penyusunan informasi yang berfokus pada pengenalan karakteristik pasaran, dokumentasi periode, serta pemahaman terhadap data yang disajikan. Pendekatan informatif membantu pembaca membedakan keterangan yang memiliki sumber jelas dari klaim yang belum dapat dibuktikan.</p>
 
 <p>Informasi mengenai hasil dan riwayat angka sebaiknya dilengkapi dengan keterangan periode, waktu pembaruan, serta sumber referensi yang dapat diperiksa. Dokumentasi yang jelas membantu pembaca memahami konteks setiap informasi tanpa menarik kesimpulan berdasarkan data yang belum terverifikasi. Oleh karena itu, ketelitian dalam membaca dan membandingkan sumber menjadi bagian penting ketika mempelajari informasi Toto Macau.</p>
 
 <h3><strong>Stabilitas Akses Situs LANDAKTOTO dan Kualitas Navigasi Halaman</strong></h3>
-<p>Stabilitas akses situs merupakan salah satu aspek teknis yang memengaruhi kenyamanan ketika membuka sebuah halaman. Faktor seperti konsistensi server, waktu respons, ketersediaan halaman, dan optimalisasi tampilan turut menentukan kualitas akses sebuah situs. <a href="https://sanjeshetakmili.com/">LANDAKTOTO</a> menjadi bagian dari pembahasan mengenai pentingnya performa situs yang terkelola secara baik. Struktur navigasi yang sederhana, pengaturan kategori yang terorganisir, serta desain responsif merupakan unsur yang dapat membantu pembaca menemukan informasi secara lebih mudah melalui komputer, tablet, maupun smartphone.</p>
+<p>Stabilitas akses situs merupakan salah satu aspek teknis yang memengaruhi kenyamanan ketika membuka sebuah halaman. Faktor seperti konsistensi server, waktu respons, ketersediaan halaman, dan optimalisasi tampilan turut menentukan kualitas akses sebuah situs. <a href="https://sanjeshetakmili.com/category/decoration/">LANDAKTOTO</a> menjadi bagian dari pembahasan mengenai pentingnya performa situs yang terkelola secara baik. Struktur navigasi yang sederhana, pengaturan kategori yang terorganisir, serta desain responsif merupakan unsur yang dapat membantu pembaca menemukan informasi secara lebih mudah melalui komputer, tablet, maupun smartphone.</p>
 
 <p>Selain performa halaman, keamanan koneksi dan transparansi identitas pengelola juga perlu diperhatikan. Penggunaan HTTPS, kejelasan kebijakan privasi, serta informasi mengenai pihak yang bertanggung jawab merupakan beberapa indikator yang dapat diperiksa ketika mengevaluasi sebuah situs. Klaim mengenai akses paling stabil atau status resmi tetap memerlukan bukti pendukung agar tidak menimbulkan pemahaman yang keliru.</p>
 
 <h3><strong>Informasi Login Situs Toto Macau dan Pentingnya Kejelasan Identitas</strong></h3>
-<p>Pembahasan mengenai <a href="https://sanjeshetakmili.com/">login situs Toto Macau</a> berkaitan dengan identitas halaman, keamanan informasi, serta transparansi pengelolaan situs. Setiap halaman yang meminta data pribadi seharusnya memiliki penjelasan mengenai tujuan pengumpulan informasi, kebijakan perlindungan data, dan ketentuan yang berlaku. LANDAKTOTO dapat dikaji melalui aspek kejelasan identitas situs dan konsistensi informasi yang ditampilkan agar pembaca memahami pentingnya memeriksa sumber sebelum mempercayai suatu alamat halaman.</p>
+<p>Pembahasan mengenai <a href="https://sanjeshetakmili.com/category/decoration/">login situs Toto Macau</a> berkaitan dengan identitas halaman, keamanan informasi, serta transparansi pengelolaan situs. Setiap halaman yang meminta data pribadi seharusnya memiliki penjelasan mengenai tujuan pengumpulan informasi, kebijakan perlindungan data, dan ketentuan yang berlaku. LANDAKTOTO dapat dikaji melalui aspek kejelasan identitas situs dan konsistensi informasi yang ditampilkan agar pembaca memahami pentingnya memeriksa sumber sebelum mempercayai suatu alamat halaman.</p>
 
 <p>Istilah resmi dan terpercaya tidak cukup dibuktikan hanya melalui tampilan halaman atau penggunaan nama tertentu. Kredibilitas perlu didukung oleh identitas pengelola yang dapat diverifikasi, informasi yang konsisten, serta kebijakan yang disampaikan secara terbuka. Pembaca juga perlu berhati-hati terhadap halaman tiruan yang menggunakan nama serupa maupun permintaan informasi pribadi yang tidak memiliki penjelasan memadai. Permainan berbasis taruhan memiliki risiko kerugian finansial dan tidak menjamin hasil tertentu.</p>
 
@@ -8172,13 +8172,13 @@ require(['jquery','Magento_Customer/js/customer-data'],
             });
         });
     });
-</script><style>#html-body [data-pb-style=DK3T6M7],#html-body [data-pb-style=EXLLNWK]{background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}#html-body [data-pb-style=EXLLNWK]{justify-content:flex-start;display:flex;flex-direction:column}#html-body [data-pb-style=DK3T6M7]{align-self:stretch}#html-body [data-pb-style=OAID5MY]{display:flex;width:100%}#html-body [data-pb-style=CEU4VQX],#html-body [data-pb-style=IQTQM3Q],#html-body [data-pb-style=PO3J8MC],#html-body [data-pb-style=WG4K5JH]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll;width:25%;align-self:stretch}#html-body [data-pb-style=R8KNU7R]{text-align:left}</style><div data-content-type="row" data-appearance="contained" data-element="main"><div class="footer-content-mckanmo-desktop" data-enable-parallax="0" data-parallax-speed="0.5" data-background-images="{}" data-background-type="image" data-video-loop="true" data-video-play-only-visible="true" data-video-lazy-load="true" data-video-fallback-src="" data-element="inner" data-pb-style="EXLLNWK"><div class="pagebuilder-column-group footer-main-column-mc" data-background-images="{}" data-content-type="column-group" data-appearance="default" data-grid-size="12" data-element="main" data-pb-style="DK3T6M7"><div class="pagebuilder-column-line" data-content-type="column-line" data-element="main" data-pb-style="OAID5MY"><div class="pagebuilder-column shop-with-us-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="CEU4VQX"><h4 class="heading-shop-with-us-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">LANDAKTOTO</h4><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/">SITUS TOTO</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/">TOGEL ONLINE</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/">SITUS TOTO</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/">TOTO TOGEL</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/">SITUS TOGEL TERPERCAYA</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/">TOTO MACAU</a></p></div></div><div class="pagebuilder-column need-help-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="PO3J8MC"><h4 class="heading-need-help-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">butuh bantuan? hubungi kami</h4><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/">hubungi kami</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/">bantuan dan faq</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="tel:+6221123456789">021-123456789</a></p>
+</script><style>#html-body [data-pb-style=DK3T6M7],#html-body [data-pb-style=EXLLNWK]{background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}#html-body [data-pb-style=EXLLNWK]{justify-content:flex-start;display:flex;flex-direction:column}#html-body [data-pb-style=DK3T6M7]{align-self:stretch}#html-body [data-pb-style=OAID5MY]{display:flex;width:100%}#html-body [data-pb-style=CEU4VQX],#html-body [data-pb-style=IQTQM3Q],#html-body [data-pb-style=PO3J8MC],#html-body [data-pb-style=WG4K5JH]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll;width:25%;align-self:stretch}#html-body [data-pb-style=R8KNU7R]{text-align:left}</style><div data-content-type="row" data-appearance="contained" data-element="main"><div class="footer-content-mckanmo-desktop" data-enable-parallax="0" data-parallax-speed="0.5" data-background-images="{}" data-background-type="image" data-video-loop="true" data-video-play-only-visible="true" data-video-lazy-load="true" data-video-fallback-src="" data-element="inner" data-pb-style="EXLLNWK"><div class="pagebuilder-column-group footer-main-column-mc" data-background-images="{}" data-content-type="column-group" data-appearance="default" data-grid-size="12" data-element="main" data-pb-style="DK3T6M7"><div class="pagebuilder-column-line" data-content-type="column-line" data-element="main" data-pb-style="OAID5MY"><div class="pagebuilder-column shop-with-us-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="CEU4VQX"><h4 class="heading-shop-with-us-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">LANDAKTOTO</h4><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/category/decoration/">SITUS TOTO</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/category/decoration/">TOGEL ONLINE</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/category/decoration/">SITUS TOTO</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/category/decoration/">TOTO TOGEL</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/category/decoration/">SITUS TOGEL TERPERCAYA</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/category/decoration/">TOTO MACAU</a></p></div></div><div class="pagebuilder-column need-help-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="PO3J8MC"><h4 class="heading-need-help-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">butuh bantuan? hubungi kami</h4><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/category/decoration/">hubungi kami</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="https://sanjeshetakmili.com/category/decoration/">bantuan dan faq</a></p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><p><a href="tel:+6221123456789">021-123456789</a></p>
 <p>24 Hours</p></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><div class="footer-desktop">
 <p>ikuti kami di media sosial</p>
 <div style="display:flex;column-gap:20px">
-    <a class="item" href="https://sanjeshetakmili.com/"><img width="10" height="19" alt="facebook icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png"></a>
-    <a class="item" href="https://sanjeshetakmili.com/"><img width="24" height="25" alt="instagram icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png"></a>
-    <a class="item" href="https://sanjeshetakmili.com/"> <img width="24" height="25" alt="youtube icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png"></a>
+    <a class="item" href="https://sanjeshetakmili.com/category/decoration/"><img width="10" height="19" alt="facebook icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png"></a>
+    <a class="item" href="https://sanjeshetakmili.com/category/decoration/"><img width="24" height="25" alt="instagram icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png"></a>
+    <a class="item" href="https://sanjeshetakmili.com/category/decoration/"> <img width="24" height="25" alt="youtube icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png"></a>
 </div>
 </div>
 <style>
@@ -8189,8 +8189,8 @@ require(['jquery','Magento_Customer/js/customer-data'],
 .footer-mobile {display:block;}
 }
 </style>
-</div></div><div class="pagebuilder-column download-ourapps-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="IQTQM3Q"><h4 class="heading-download-apps-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">unduh aplikasi LANDAKTOTO</h4><div class="footer-apple-store-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://panda-autopista-santafe-register.pages.dev/"><img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/apple-en.png" alt="download app apple store">
-</a></div><div class="footer-google-play-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://panda-autopista-santafe-register.pages.dev/"><img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/google-en.png" alt="download app google play"></a>
+</div></div><div class="pagebuilder-column download-ourapps-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="IQTQM3Q"><h4 class="heading-download-apps-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">unduh aplikasi LANDAKTOTO</h4><div class="footer-apple-store-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/"><img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/apple-en.png" alt="download app apple store">
+</a></div><div class="footer-google-play-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://sanjeshetakmili-login-landaktoto.pages.dev/"><img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/google-en.png" alt="download app google play"></a>
 
 <style>
 @media (min-width:768px){
@@ -8202,14 +8202,14 @@ require(['jquery','Magento_Customer/js/customer-data'],
 </style></div><div class="footer-google-play-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><div class="footer-mobile" style="text-align:center;margin-top:15px;">
 <p>ikuti kami di media sosial</p>
 <div style="display:flex;column-gap:20px;justify-content: center;">
-    <a class="item" href="https://sanjeshetakmili.com/"><img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png" alt="facebook icon"></a>
-    <a class="item" href="https://sanjeshetakmili.com/"><img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png" alt="instagram icon"></a>
-    <a class="item" href="https://sanjeshetakmili.com/"> <img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png" alt="youtube icon"></a>
+    <a class="item" href="https://sanjeshetakmili.com/category/decoration/"><img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png" alt="facebook icon"></a>
+    <a class="item" href="https://sanjeshetakmili.com/category/decoration/"><img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png" alt="instagram icon"></a>
+    <a class="item" href="https://sanjeshetakmili.com/category/decoration/"> <img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png" alt="youtube icon"></a>
 </div>
 </div>
 </div></div><div class="pagebuilder-column accept-pay" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="WG4K5JH"><h4 data-content-type="heading" data-appearance="default" data-element="main" data-pb-style="R8KNU7R">we accept</h4><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><div class="footer-promo"> 
 <span><img loading="lazy" width="359" height="90" src="https://www.mothercare.co.id/media/wysiwyg/footer_payment_method.png" alt="mothercare payment method"></span> 
-<span><a target="_blank" href="https://sanjeshetakmili.com/"><img loading="lazy" width="117" height="60" style="max-height: 60px;margin:0 auto 15px;" src="https://imgaku.com/images/gif-lt.gif" alt="iso logo"></a></span>
+<span><a target="_blank" href="https://sanjeshetakmili.com/category/decoration/"><img loading="lazy" width="117" height="60" style="max-height: 60px;margin:0 auto 15px;" src="https://imgaku.com/images/gif-lt.gif" alt="iso logo"></a></span>
 </div>
 <div>
 <span>Direktorat Jenderal Perlindungan Konsumen dan Tertib Niaga <br>
@@ -8271,7 +8271,7 @@ margin:0 26px 35px;
 		let dataMinicart = $('#giftreg-message-minicart');
 		let datapdp = $('#giftreg-message-pdp');
 
-		let formUrl = 'https://sanjeshetakmili.com/';
+		let formUrl = 'https://sanjeshetakmili.com/category/decoration/';
 
 		// $('.action.showcart').click(function(){
 		// 	setTimeout(function(){
@@ -8648,7 +8648,7 @@ margin:0 26px 35px;
                         "component": "Magento_MultipleWishlist/js/view/multiple-wishlist",
                         "config": {
                             "multipleWishlistOptions": {
-                                "createUrl": "https://sanjeshetakmili.com/",
+                                "createUrl": "https://sanjeshetakmili.com/category/decoration/",
                                 "wishlistLink": ".action.towishlist"
                             }
                         }
