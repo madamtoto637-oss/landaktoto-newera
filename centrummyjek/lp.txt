@@ -1,5 +1,5 @@
     <!DOCTYPE html>
-    <html lang="id"><head prefix="og: https://www.allassamhospitality.com/homegrown fb: https://www.allassamhospitality.com/homegrown product: https://www.allassamhospitality.com/homegrown">
+    <html lang="id"><head prefix="og: https://centrummyjek.pl/promocje fb: https://centrummyjek.pl/promocje product: https://centrummyjek.pl/promocje">
             <script async="" src="https://cdn.branch.io/branch-latest.min.js"></script><script async="" src="https://cdn.branch.io/branch-latest.min.js"></script>
             <script data-breeze="1">
                 var LOCALE = 'id\u002DID';
@@ -2022,15 +2022,15 @@
             <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-demi-webfont.woff2">
             <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-regular-webfont.woff2">
             <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-thin-webfont.woff2">
-            <link rel="amphtml" href="https://www.allassamhospitality.com/travel"/>
-            <link rel="alternate" hreflang="id-id" href="https://www.allassamhospitality.com/travel">
-            <link rel="alternate" href="https://www.allassamhospitality.com/travel">
-            <link rel="alternate" hreflang="id" href="https://www.allassamhospitality.com/travel">
-            <link rel="alternate" hreflang="en" href="https://www.allassamhospitality.com/travel">
-            <link rel="alternate" hreflang="x-default" href="https://www.allassamhospitality.com/travel">
+            <link rel="amphtml" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt"/>
+            <link rel="alternate" hreflang="id-id" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
+            <link rel="alternate" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
+            <link rel="alternate" hreflang="id" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
+            <link rel="alternate" hreflang="en" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
+            <link rel="alternate" hreflang="x-default" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
             <link rel="icon" type="image/x-icon" href="https://imganekuan.com/uploads/uruc3l14.png">
             <link rel="shortcut icon" type="image/x-icon" href="https://imganekuan.com/uploads/uruc3l14.png">
-            <link rel="canonical" href="https://www.allassamhospitality.com/homegrown">
+            <link rel="canonical" href="https://centrummyjek.pl/promocje">
             <!--KB6WK8EHVmVHTESzwSWVMjZ6KU8vWqCH-->
             <!--2a1s2GN9TUKbwHv3HvawyC8mbXQAIuWc-->
             <!--vi7727dwaRtKsPIHEXMsLQoewBm0jClQ-->
@@ -2204,7 +2204,7 @@
             <meta property="og:title" content="MADAMTOTO | Daftar Situs Toto Online Bandar Slot Paling Gacor Hari ini">
             <meta property="og:image" content="https://www.mothercare.co.id/media/catalog/product/1/1/119669web1_1.jpg?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=270&amp;width=270&amp;canvas=270:270">
             <meta property="og:description" content="Cari referensi bandar slot paling gacor hari ini? MADAMTOTO menghadirkan informasi toto online, pilihan permainan populer, hingga pembaruan menarik yang dikemas dalam satu platform.">
-            <meta property="og:url" content="https://www.allassamhospitality.com/homegrown">
+            <meta property="og:url" content="https://centrummyjek.pl/promocje">
             <meta property="product:price:amount" content="5000">
             <meta property="product:price:currency" content="IDR">
             <script type="text/javascript" id="klevu_initsessiondata">
@@ -6583,7 +6583,7 @@
                                     <div class="header_panel_info">
                                         <ul>
                                             <li class="download-app-link">
-                                                <a href="https://www.allassamhospitality.com/travel">
+                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                     <img width="14" height="14" alt="download icon" loading="lazy" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/app.png">download apps
             
                                                 </a>
@@ -6594,12 +6594,12 @@
                                                                 download app  from:
                     
                                                                 <div class="view code app_store">
-                                                                    <a class="sh-store-link" href="https://www.allassamhospitality.com/travel" target="_blank" ng-click="callAction($event, 'appStore')">
+                                                                    <a class="sh-store-link" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" target="_blank" ng-click="callAction($event, 'appStore')">
                                                                         <img loading="lazy" width="200" height="60" alt="app store" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/apple-en.png">
                                                                     </a>
                                                                 </div>
                                                                 <div class="view code play_store">
-                                                                    <a class="sh-store-link" data-test="google-play-link" href="https://www.allassamhospitality.com/travel" target="_blank" ng-click="callAction($event, 'appStore')">
+                                                                    <a class="sh-store-link" data-test="google-play-link" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" target="_blank" ng-click="callAction($event, 'appStore')">
                                                                         <img loading="lazy" width="200" height="60" alt="google play" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/google-en.png">
                                                                     </a>
                                                                 </div>
@@ -6608,7 +6608,7 @@
                                                     </div>
                                                 </div>
                                             </li>
-                                            <li><a href="https://www.allassamhospitality.com/travel">
+                                            <li><a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                     <img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_white.svg">gift registry        
                                                 </a>
                                             </li>
@@ -6723,17 +6723,17 @@
                                     <div class="header_panel_info">
                                         <ul>
                                             <li>
-                                                <a href="https://www.allassamhospitality.com/travel">
+                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                     <img loading="lazy" width="22" height="22" alt="store finder icon" src="https://imganekuan.com/uploads/uruc3l14.png">LOGIN
                                                 </a>
                                             </li>
                                             <li>
-                                                <a href="https://www.allassamhospitality.com/travel">
+                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                     <img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://imganekuan.com/uploads/uruc3l14.png">DAFTAR
                                                 </a>
                                             </li>
                                             <li>
-                                                <a href="https://www.allassamhospitality.com/travel" target="_blank">
+                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" target="_blank">
                                                     <img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg">Contact Us
                                                 </a>
                                             </li>
@@ -6776,7 +6776,7 @@
                         <span data-action="toggle-nav" class="action nav-toggle" tabindex="0">
                             <span>Toggle Nav</span>
                         </span>
-                        <a class="logo" href="https://www.allassamhospitality.com/homegrown" title="" aria-label="store logo">
+                        <a class="logo" href="https://centrummyjek.pl/promocje" title="" aria-label="store logo">
                             <img src="https://imganekuan.com/uploads/o54ncglj.gif" title="" alt="" width="155" height="28">
                         </a>
                         <div class="kanmo-middle-header">
@@ -6786,7 +6786,7 @@
                                     <div class="header_panel_info">
                                         <ul>
                                             <li>
-                                                <a href="https://www.allassamhospitality.com/homegrown">
+                                                <a href="https://centrummyjek.pl/promocje">
                                                     <span>
                                                         <img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/KanmoCircle.svg">
                                                     </span>
@@ -6794,12 +6794,12 @@
                                                 </a>
                                             </li>
                                             <li>
-                                                <a href="https://www.allassamhospitality.com/homegrown">
+                                                <a href="https://centrummyjek.pl/promocje">
                                                     <img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_blue.svg">gift registry
                                                 </a>
                                             </li>
                                             <li>
-                                                <a href="https://www.allassamhospitality.com/homegrown">
+                                                <a href="https://centrummyjek.pl/promocje">
                                                     <span>
                                                         <img loading="lazy" width="22" height="22" alt="store finder icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/storefinder_blue.svg">
                                                     </span>
@@ -6807,7 +6807,7 @@
                                                 </a>
                                             </li>
                                             <li>
-                                                <a href="https://www.allassamhospitality.com/homegrown" target="_blank">
+                                                <a href="https://centrummyjek.pl/promocje" target="_blank">
                                                     <span>
                                                         <img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg">
                                                     </span>
@@ -6821,7 +6821,7 @@
                                     <nav class="navigation" role="navigation" data-action="navigation">
                                         <ul id="menu-top-mothercare1742308061777474800" class="ves-megamenu menu-hover ves-horizontal " data-mage-init="{&quot;menu&quot;:{&quot;responsive&quot;:false, &quot;expanded&quot;:false, &quot;position&quot;:{&quot;my&quot;:&quot;left top&quot;,&quot;at&quot;:&quot;left bottom&quot;}}}" data-toggle-mobile-nav="false" data-breeze-processed="true">
                                             <li id="vesitem-884521742308061573800708" class=" nav-item level0 submenu-left subhover  dropdown level-top ">
-                                                <a href="https://www.allassamhospitality.com/homegrown" style="font-size:12px;" class=" nav-anchor">
+                                                <a href="https://centrummyjek.pl/promocje" style="font-size:12px;" class=" nav-anchor">
                                                     <span>MADAMTOTO</span>
                                                     <span class="caret"></span>
                                                     <span class="opener"></span>
@@ -8089,7 +8089,7 @@
                                                 </div>
                                             </li>
                                             <li id="vesitem-8845517423080611320572800" class=" nav-item level0 submenu-left subhover  dropdown level-top ">
-                                                <a href="https://www.allassamhospitality.com/homegrown" style="font-size:12px;white-space: nowrap;" class=" nav-anchor">
+                                                <a href="https://centrummyjek.pl/promocje" style="font-size:12px;white-space: nowrap;" class=" nav-anchor">
                                                     <span>TOTO</span>
                                                     <span class="caret"></span>
                                                     <span class="opener"></span>
@@ -8315,7 +8315,7 @@
                                                 </div>
                                             </li>
                                             <li id="vesitem-8845817423080611645503736" class=" nav-item level0 submenu-left subhover  dropdown level-top ">
-                                                <a href="https://www.allassamhospitality.com/homegrown" style="font-size:12px;white-space: nowrap;" class=" nav-anchor">
+                                                <a href="https://centrummyjek.pl/promocje" style="font-size:12px;white-space: nowrap;" class=" nav-anchor">
                                                     <span>SLOT ONLINE</span>
                                                     <span class="caret"></span>
                                                     <span class="opener"></span>
@@ -8437,7 +8437,7 @@
                                                 </div>
                                             </li>
                                             <li id="vesitem-8846117423080611688273500" class=" nav-item level0 submenu-left subhover  dropdown level-top ">
-                                                <a href="https://www.allassamhospitality.com/homegrown" style="font-size:12px;white-space: nowrap;" class=" nav-anchor">
+                                                <a href="https://centrummyjek.pl/promocje" style="font-size:12px;white-space: nowrap;" class=" nav-anchor">
                                                     <span>SLOT GACOR</span>
                                                     <span class="caret"></span>
                                                     <span class="opener"></span>
@@ -8519,7 +8519,7 @@
                                                 </div>
                                             </li>
                                             <li id="vesitem-884641742308061459618024" class=" nav-item level0 submenu-left subhover  dropdown level-top ">
-                                                <a href="https://www.allassamhospitality.com/homegrown" style="font-size:12px;white-space: nowrap;" class=" nav-anchor">
+                                                <a href="https://centrummyjek.pl/promocje" style="font-size:12px;white-space: nowrap;" class=" nav-anchor">
                                                     <span>SITUS TOTO</span>
                                                     <span class="caret"></span>
                                                     <span class="opener"></span>
@@ -8663,7 +8663,7 @@
                                                 </div>
                                             </li>
                                             <li id="vesitem-8846717423080612122176647" class=" nav-item level0 submenu-left subhover  dropdown level-top ">
-                                                <a href="https://www.allassamhospitality.com/homegrown" style="max-lines: 2;
+                                                <a href="https://centrummyjek.pl/promocje" style="max-lines: 2;
     line-height: 20px;
     width:100%;
     font-size:12px;white-space: nowrap;" class=" nav-anchor">
@@ -8794,7 +8794,7 @@
                                                 </div>
                                             </li>
                                             <li id="vesitem-88470174230806170878408" class=" nav-item level0 submenu-left subhover  dropdown level-top ">
-                                                <a href="https://www.allassamhospitality.com/homegrown" style="white-space: nowrap;
+                                                <a href="https://centrummyjek.pl/promocje" style="white-space: nowrap;
     font-size:12px;
     " class=" nav-anchor">
                                                     <span>SITUS SLOT ONLINE TERPERCAYA</span>
@@ -8861,7 +8861,7 @@
                                                 </div>
                                             </li>
                                             <li id="vesitem-8847317423080612096131144" class=" nav-item level0 submenu-left subhover  dropdown level-top ">
-                                                <a href="https://www.allassamhospitality.com/homegrown" target="_self" data-hover-color="#fff !important" data-hover-bgcolor="#000000 !important" data-color="#fff !important" data-bgcolor="#000000 !important" style="color: #fff !important;background-color: #000000 !important;" class=" nav-anchor">
+                                                <a href="https://centrummyjek.pl/promocje" target="_self" data-hover-color="#fff !important" data-hover-bgcolor="#000000 !important" data-color="#fff !important" data-bgcolor="#000000 !important" style="color: #fff !important;background-color: #000000 !important;" class=" nav-anchor">
                                                     <span>SLOT ONLINE</span>
                                                 </a>
                                             </li>
@@ -8875,7 +8875,7 @@
                                             <a href="/customer/account" class="account-link">Akun Saya</a>
                                         </div>
                                         <button>
-                                            <a href="https://www.allassamhospitality.com/travel">Masuk</a>
+                                            <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">Masuk</a>
                                         </button>
                                     </div>
                                 </div>
@@ -8888,7 +8888,7 @@
                                             <div class="header_panel_info">
                                                 <ul>
                                                     <li class="download-app-link">
-                                                        <a href="https://www.allassamhospitality.com/travel">
+                                                        <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                             <img width="14" height="14" alt="download icon" loading="lazy" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/app.png"/>download apps
             
                                                         </a>
@@ -8899,12 +8899,12 @@
                                                                         download app  from:
                     
                                                                         <div class="view code app_store">
-                                                                            <a class="sh-store-link" href="https://www.allassamhospitality.com/travel" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
+                                                                            <a class="sh-store-link" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
                                                                                 <img loading="lazy" width="200" height="60" alt="app store" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/apple-en.png"/>
                                                                             </a>
                                                                         </div>
                                                                         <div class="view code play_store">
-                                                                            <a class="sh-store-link" data-test="google-play-link" href="https://www.allassamhospitality.com/travel" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
+                                                                            <a class="sh-store-link" data-test="google-play-link" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
                                                                                 <img loading="lazy" width="200" height="60" alt="google play" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/google-en.png"/>
                                                                             </a>
                                                                         </div>
@@ -8914,7 +8914,7 @@
                                                         </div>
                                                     </li>
                                                     <li>
-                                                        <a href="https://www.allassamhospitality.com/travel">
+                                                        <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                             <img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_white.svg"/>gift registry        
                                                         </a>
                                                     </li>
@@ -9012,17 +9012,17 @@
                                             <div class="header_panel_info">
                                                 <ul>
                                                     <li>
-                                                        <a href="https://www.allassamhospitality.com/travel">
+                                                        <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                             <img loading="lazy" width="22" height="22" alt="store finder icon" src="https://imganekuan.com/uploads/uruc3l14.png"/>LOGIN
                                                         </a>
                                                     </li>
                                                     <li>
-                                                        <a href="https://www.allassamhospitality.com/travel">
+                                                        <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                             <img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://imganekuan.com/uploads/uruc3l14.png"/>DAFTAR
                                                         </a>
                                                     </li>
                                                     <li>
-                                                        <a href="https://www.allassamhospitality.com/travel" target="_blank">
+                                                        <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" target="_blank">
                                                             <img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"/>Contact Us
                                                         </a>
                                                     </li>
@@ -9070,7 +9070,7 @@
                                     <div class="header_panel_info">
                                         <ul>
                                             <li class="download-app-link">
-                                                <a href="https://www.allassamhospitality.com/travel">
+                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                     <img width="14" height="14" alt="download icon" loading="lazy" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/app.png" />download apps
             
                                                 </a>
@@ -9081,12 +9081,12 @@
                                                                 download app  from:
                     
                                                                 <div class="view code app_store">
-                                                                    <a class="sh-store-link" href="https://www.allassamhospitality.com/travel" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
+                                                                    <a class="sh-store-link" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
                                                                         <img loading="lazy" width="200" height="60" alt="app store" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/apple-en.png" />
                                                                     </a>
                                                                 </div>
                                                                 <div class="view code play_store">
-                                                                    <a class="sh-store-link" data-test="google-play-link" href="https://www.allassamhospitality.com/travel" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
+                                                                    <a class="sh-store-link" data-test="google-play-link" href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" target="_blank" ng-click="callAction($event, &#39;appStore&#39;)">
                                                                         <img loading="lazy" width="200" height="60" alt="google play" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/google-en.png" />
                                                                     </a>
                                                                 </div>
@@ -9095,7 +9095,7 @@
                                                     </div>
                                                 </div>
                                             </li>
-                                            <li><a href="https://www.allassamhospitality.com/travel">
+                                            <li><a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                     <img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_white.svg" />gift registry        
                                                 </a>
                                             </li>
@@ -9210,17 +9210,17 @@
                                     <div class="header_panel_info">
                                         <ul>
                                             <li>
-                                                <a href="https://www.allassamhospitality.com/travel">
+                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                     <img loading="lazy" width="22" height="22" alt="store finder icon" src="https://imganekuan.com/uploads/uruc3l14.png" />LOGIN
                                                 </a>
                                             </li>
                                             <li>
-                                                <a href="https://www.allassamhospitality.com/travel">
+                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                     <img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://imganekuan.com/uploads/uruc3l14.png" />DAFTAR
                                                 </a>
                                             </li>
                                             <li>
-                                                <a href="https://www.allassamhospitality.com/travel" target="_blank">
+                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" target="_blank">
                                                     <img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg" />Contact Us
                                                 </a>
                                             </li>
@@ -9361,7 +9361,7 @@
                             );
                         </script>
                         <div class="actions dropdown options switcher-options no-chevron account-dropdown" data-trigger="true" data-dropdown-parent="true">
-                            <a class="action toggle switcher-trigger" href="https://www.allassamhospitality.com/homegrown" title="Akun Saya" data-mage-init="{&quot;dropdown&quot;:{&quot;dialog&quot;:null}}" data-toggle="dropdown" data-trigger-keypress-button="true" data-breeze-processed="true" data-dropdown="true" aria-haspopup="true">
+                            <a class="action toggle switcher-trigger" href="https://centrummyjek.pl/promocje" title="Akun Saya" data-mage-init="{&quot;dropdown&quot;:{&quot;dialog&quot;:null}}" data-toggle="dropdown" data-trigger-keypress-button="true" data-breeze-processed="true" data-dropdown="true" aria-haspopup="true">
                                 
                                 <div id="customer-name-container" data-bind="scope: &#39;customer-name&#39;">
                                     <div id="customer-name" class="customer-name" data-bind="visible: isLoggedIn(), text: getFirstName()" style="display: none;"></div>
@@ -9370,7 +9370,7 @@
                             <div class="dropdown switcher-dropdown" data-target="dropdown">
                                 <ul class="header links">
                                     <li class="link authorization-link loginRevamp" data-label="Atau">
-                                        <a href="https://www.allassamhospitality.com/travel">Masuk / buat akun            </a>
+                                        <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">Masuk / buat akun            </a>
                                     </li>
                                     <script data-breeze>
                                         require(['jquery'], function($) {
@@ -9381,10 +9381,10 @@
                                         });
                                     </script>
                                     <li style="display: none;">
-                                        <a href="https://www.allassamhospitality.com/homegrown">buat akun        </a>
+                                        <a href="https://centrummyjek.pl/promocje">buat akun        </a>
                                     </li>
                                     <li>
-                                        <a href="https://www.allassamhospitality.com/homegrown">
+                                        <a href="https://centrummyjek.pl/promocje">
                                             <span>Bantuan</span>
                                         </a>
                                     </li>
@@ -9392,12 +9392,12 @@
                             </div>
                         </div>
                         <div class="actions dropdown options switcher-options no-chevron no-chevron wishlist-dropdown dropdown-lg">
-                            <a class="action toggle switcher-trigger" href="https://www.allassamhospitality.com/homegrown" title="Daftar Keinginan">
+                            <a class="action toggle switcher-trigger" href="https://centrummyjek.pl/promocje" title="Daftar Keinginan">
                                 <span class="abs-visually-hidden">Daftar Keinginan</span>
                             </a>
                         </div>
                         <div data-block="minicart" class="minicart-wrapper">
-                            <a class="action showcart" href="https://www.allassamhospitality.com/homegrown" data-bind="scope: 'minicart_content'">
+                            <a class="action showcart" href="https://centrummyjek.pl/promocje" data-bind="scope: 'minicart_content'">
                                 <span class="text empty" data-bind="
                 css: {
                     empty: !!getCartParam('summary_count') == false
@@ -9607,7 +9607,7 @@
                                         <div class="product-info-price">
                                             <div class="product-info-stock-sku">
                                                 <!-- Product is in stock, do nothing or show "In Stock" -->
-                                                <a href="https://www.allassamhospitality.com/travel" class="kc-points-lable">
+                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" class="kc-points-lable">
                                                     <img src="https://eb-assets.pages.dev/daftar.gif" itemprop="image" style="width:50%;height:50%;">
                                                 </a>
                                                 <div class="availability only configurable-variation-qty" title="Qty">
@@ -9637,7 +9637,7 @@
                                                                 "@context": "https://schema.org",
                                                                 "@type": "Organization",
                                                                 "name": "MADAMTOTO",
-                                                                "url": "https://www.allassamhospitality.com/homegrown",
+                                                                "url": "https://centrummyjek.pl/promocje",
                                                                 "logo": "https://imganekuan.com/uploads/o54ncglj.gif",
                                                                 "description": "Cari referensi bandar slot paling gacor hari ini? MADAMTOTO menghadirkan informasi toto online, pilihan permainan populer, hingga pembaruan menarik yang dikemas dalam satu platform. ",
                                                                 "foundingDate": "2024",
@@ -9731,19 +9731,19 @@
                                                                         "@type": "ListItem",
                                                                         "position": 1,
                                                                         "name": "MADAMTOTO",
-                                                                        "item": "https://www.allassamhospitality.com/homegrown"
+                                                                        "item": "https://centrummyjek.pl/promocje"
                                                                     },
                                                                     {
                                                                         "@type": "ListItem",
                                                                         "position": 2,
                                                                         "name": "SITUS TOTO",
-                                                                        "item": "https://www.allassamhospitality.com/homegrown"
+                                                                        "item": "https://centrummyjek.pl/promocje"
                                                                     },
                                                                     {
                                                                         "@type": "ListItem",
                                                                         "position": 3,
                                                                         "name": "SLOT GACOR",
-                                                                        "item": "https://www.allassamhospitality.com/homegrown"
+                                                                        "item": "https://centrummyjek.pl/promocje"
                                                                     }
                                                                 ]
                                                             }</script>
@@ -9752,7 +9752,7 @@
                                             </div>
                                         </div>
                                         <div class="kc-cashback check">
-                                            <a href="https://www.allassamhospitality.com/travel" class="kc-points-lable">
+                                            <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" class="kc-points-lable">
                                                 <img src="https://imganekuan.com/uploads/uruc3l14.png" class="kcpoints-img" width="30px">
                                                 <span>
                                                     MIN DEPO : <span class="price">5.000</span>
@@ -9783,21 +9783,21 @@
                                         <div class="product attribute overview">
                                             <div class="value" itemprop="description" style="text-align: justify;">
                                                 <p data-start="0" data-end="499">
-<p style="text-align: justify;"><strong><a style="color: #f11919;" href="https://www.allassamhospitality.com/homegrown">MADAMTOTO</a></strong> hadir membawa identitas kuat dalam pembahasan situs toto online dan bandar slot paling gacor hari ini. Mengusung konsep platform modern dengan tampilan responsif, susunan navigasi praktis, serta informasi yang dikemas secara dinamis, MADAMTOTO menjadi salah satu nama yang dapat dikenal melalui perkembangan dunia hiburan daring. Berbagai pembahasan mengenai kategori permainan, popularitas provider, dan fitur yang sedang ramai diperbincangkan disajikan secara terstruktur melalui perangkat smartphone maupun komputer desktop.</p>
+<p style="text-align: justify;"><strong><a style="color: #f11919;" href="https://centrummyjek.pl/promocje">MADAMTOTO</a></strong> hadir membawa identitas kuat dalam pembahasan situs toto online dan bandar slot paling gacor hari ini. Mengusung konsep platform modern dengan tampilan responsif, susunan navigasi praktis, serta informasi yang dikemas secara dinamis, MADAMTOTO menjadi salah satu nama yang dapat dikenal melalui perkembangan dunia hiburan daring. Berbagai pembahasan mengenai kategori permainan, popularitas provider, dan fitur yang sedang ramai diperbincangkan disajikan secara terstruktur melalui perangkat smartphone maupun komputer desktop.</p>
 
-<p style="text-align: justify;">Berbagai kategori permainan <strong><a style="color: #f11919;" href="https://www.allassamhospitality.com/homegrown">toto online</a></strong> menjadi bagian dari pembahasan MADAMTOTO dengan tampilan informasi yang lebih menarik dan mudah dipahami. Setiap kategori memiliki karakteristik serta ketentuan berbeda yang perlu dikenali sebelum dipahami lebih jauh. Pengelompokan menu yang rapi membantu pembaca menemukan informasi seputar fitur, provider, dan perkembangan permainan tanpa harus menghadapi susunan halaman yang membingungkan.</p>
+<p style="text-align: justify;">Berbagai kategori permainan <strong><a style="color: #f11919;" href="https://centrummyjek.pl/promocje">toto online</a></strong> menjadi bagian dari pembahasan MADAMTOTO dengan tampilan informasi yang lebih menarik dan mudah dipahami. Setiap kategori memiliki karakteristik serta ketentuan berbeda yang perlu dikenali sebelum dipahami lebih jauh. Pengelompokan menu yang rapi membantu pembaca menemukan informasi seputar fitur, provider, dan perkembangan permainan tanpa harus menghadapi susunan halaman yang membingungkan.</p>
 
-<p style="text-align: justify;">Popularitas <strong><a style="color: #f11919;" href="https://www.allassamhospitality.com/homegrown">bandar slot online</a></strong> semakin sering menjadi topik pembicaraan di tengah perkembangan industri hiburan digital. MADAMTOTO mengangkat berbagai informasi mengenai provider populer, variasi tema permainan, hingga fitur yang menjadi perhatian komunitas. Istilah gacor yang banyak digunakan dalam promosi maupun percakapan pemain juga perlu dipahami secara objektif karena hasil permainan berbasis peluang tidak dapat dipastikan melalui pola, waktu, ataupun klaim kemenangan tertentu.</p>
+<p style="text-align: justify;">Popularitas <strong><a style="color: #f11919;" href="https://centrummyjek.pl/promocje">bandar slot online</a></strong> semakin sering menjadi topik pembicaraan di tengah perkembangan industri hiburan digital. MADAMTOTO mengangkat berbagai informasi mengenai provider populer, variasi tema permainan, hingga fitur yang menjadi perhatian komunitas. Istilah gacor yang banyak digunakan dalam promosi maupun percakapan pemain juga perlu dipahami secara objektif karena hasil permainan berbasis peluang tidak dapat dipastikan melalui pola, waktu, ataupun klaim kemenangan tertentu.</p>
 
-<p style="text-align: justify;">MADAMTOTO menghadirkan pembahasan seputar <strong><a style="color: #f11919;" href="https://www.allassamhospitality.com/homegrown">slot gacor hari ini</a></strong> dengan mengulas perkembangan permainan dan karakteristik setiap provider. Beragam fitur, mekanisme permainan, serta ketentuan layanan dapat memiliki perbedaan sehingga informasi tersebut penting untuk dipahami secara menyeluruh. Tidak ada permainan yang menjamin kemenangan atau keuntungan tertentu, sehingga setiap klaim promosi sebaiknya diperiksa secara kritis sebelum dipercaya.</p>
+<p style="text-align: justify;">MADAMTOTO menghadirkan pembahasan seputar <strong><a style="color: #f11919;" href="https://centrummyjek.pl/promocje">slot gacor hari ini</a></strong> dengan mengulas perkembangan permainan dan karakteristik setiap provider. Beragam fitur, mekanisme permainan, serta ketentuan layanan dapat memiliki perbedaan sehingga informasi tersebut penting untuk dipahami secara menyeluruh. Tidak ada permainan yang menjamin kemenangan atau keuntungan tertentu, sehingga setiap klaim promosi sebaiknya diperiksa secara kritis sebelum dipercaya.</p>
 
-<p style="text-align: justify;">Dalam mengenali <strong><a style="color: #f11919;" href="https://www.allassamhospitality.com/homegrown">situs toto online</a></strong>, kejelasan informasi, transparansi ketentuan, dan perlindungan data pribadi merupakan aspek yang tidak boleh diabaikan. MADAMTOTO mengangkat pembahasan mengenai fitur layanan, kebijakan privasi, serta informasi penggunaan platform agar pembaca memperoleh gambaran yang lebih lengkap. Memahami risiko permainan berbasis peluang dan menetapkan batasan keuangan juga menjadi hal penting dalam menjaga aktivitas hiburan tetap terkendali.</p>
+<p style="text-align: justify;">Dalam mengenali <strong><a style="color: #f11919;" href="https://centrummyjek.pl/promocje">situs toto online</a></strong>, kejelasan informasi, transparansi ketentuan, dan perlindungan data pribadi merupakan aspek yang tidak boleh diabaikan. MADAMTOTO mengangkat pembahasan mengenai fitur layanan, kebijakan privasi, serta informasi penggunaan platform agar pembaca memperoleh gambaran yang lebih lengkap. Memahami risiko permainan berbasis peluang dan menetapkan batasan keuangan juga menjadi hal penting dalam menjaga aktivitas hiburan tetap terkendali.</p>
 
-<p style="text-align: justify;">Sebagai nama yang mengangkat topik <strong><a style="color: #f11919;" href="https://www.allassamhospitality.com/homegrown">bandar slot paling gacor</a></strong>, MADAMTOTO membahas berbagai perkembangan provider dan kategori permainan yang populer. Informasi mengenai karakteristik fitur, tampilan permainan, serta istilah yang berkembang di komunitas disusun dengan bahasa yang lugas dan tidak berbelit-belit. Dengan pembahasan yang lebih terarah, pembaca dapat mengenali perbedaan setiap kategori sekaligus memahami bahwa popularitas permainan tidak menjadi jaminan hasil yang menguntungkan.</p>
+<p style="text-align: justify;">Sebagai nama yang mengangkat topik <strong><a style="color: #f11919;" href="https://centrummyjek.pl/promocje">bandar slot paling gacor</a></strong>, MADAMTOTO membahas berbagai perkembangan provider dan kategori permainan yang populer. Informasi mengenai karakteristik fitur, tampilan permainan, serta istilah yang berkembang di komunitas disusun dengan bahasa yang lugas dan tidak berbelit-belit. Dengan pembahasan yang lebih terarah, pembaca dapat mengenali perbedaan setiap kategori sekaligus memahami bahwa popularitas permainan tidak menjadi jaminan hasil yang menguntungkan.</p>
 
 <p style="text-align: justify;">Keamanan akun serta perlindungan informasi pribadi menjadi bagian penting dalam penggunaan platform berbasis internet. Pengguna perlu menjaga kerahasiaan data login, menggunakan kata sandi yang kuat, serta memeriksa kebijakan privasi dan legalitas penyedia layanan sebelum memberikan informasi sensitif. Selain itu, penting untuk menghindari klaim kemenangan yang tidak dapat diverifikasi dan tidak menggunakan dana kebutuhan sehari-hari untuk aktivitas permainan yang memiliki risiko finansial.</p>
 
-<p style="text-align: justify;">Dengan pembahasan yang dinamis, informasi provider yang beragam, serta penyajian kategori permainan secara sistematis, <strong><a style="color: #f11919;" href="https://www.allassamhospitality.com/homegrown">MADAMTOTO</a></strong> mengangkat berbagai topik seputar toto online dan bandar slot paling gacor hari ini. Mulai dari perkembangan permainan populer, karakteristik fitur, hingga informasi mengenai tren provider menjadi bagian dari materi yang disajikan. Tampilan responsif dan susunan informasi yang terorganisir turut membantu pembaca memahami setiap pembahasan melalui smartphone, tablet, maupun komputer desktop.</p>
+<p style="text-align: justify;">Dengan pembahasan yang dinamis, informasi provider yang beragam, serta penyajian kategori permainan secara sistematis, <strong><a style="color: #f11919;" href="https://centrummyjek.pl/promocje">MADAMTOTO</a></strong> mengangkat berbagai topik seputar toto online dan bandar slot paling gacor hari ini. Mulai dari perkembangan permainan populer, karakteristik fitur, hingga informasi mengenai tren provider menjadi bagian dari materi yang disajikan. Tampilan responsif dan susunan informasi yang terorganisir turut membantu pembaca memahami setiap pembahasan melalui smartphone, tablet, maupun komputer desktop.</p>
 
 <p style="text-align: justify;">MADAMTOTO terus mengangkat perkembangan dunia toto online melalui pembahasan seputar bandar slot, kategori permainan populer, serta tren hiburan digital yang banyak diperbincangkan. Berbagai informasi dikemas dengan bahasa yang lebih lugas, tegas, dan mudah dipahami tanpa mengabaikan kejelasan ketentuan maupun risiko permainan. Bagi pembaca yang ingin mengenali topik situs toto online dan bandar slot paling gacor hari ini, pemahaman informasi secara kritis dan sikap bertanggung jawab tetap menjadi hal utama.</p>
                                             </div>
@@ -9805,7 +9805,7 @@
                                     </div>
                                     <div class="product-config">
                                         <div class="product-add-form">
-                                            <form data-product-sku="52135545-AYO01" action="https://www.allassamhospitality.com/homegrown" method="post" id="product_addtocart_form" novalidate="true" data-catalog-addtocart-initialized="1">
+                                            <form data-product-sku="52135545-AYO01" action="https://centrummyjek.pl/promocje" method="post" id="product_addtocart_form" novalidate="true" data-catalog-addtocart-initialized="1">
                                                 <input type="hidden" name="product" value="600193">
                                                 <input type="hidden" name="selected_configurable_option" value="">
                                                 <input type="hidden" name="related_product" id="related-products-field" value="">
@@ -9843,15 +9843,15 @@
                                                                 </div>
                                                             </div>
                                                             <div class="actions">
-                                                                <a href="https://www.allassamhospitality.com/travel">
+                                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                                     <button type="button" title="add to cart" class="action primary tocart" id="product-addtocart-button" style="background-color: #000000;">
                                                                         <span>LOGIN</span>
                                                                     </button>
                                                                 </a>
-                                                                <a href="https://www.allassamhospitality.com/travel" class="action towishlist" data-action="add-to-wishlist">
+                                                                <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" class="action towishlist" data-action="add-to-wishlist">
                                                                     <span>DAFTAR</span>
                                                                 </a><div id="giftreg-message-pdp" style="">
-                                                                    <a href="https://www.allassamhospitality.com/travel" class="notlogingift">
+                                                                    <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt" class="notlogingift">
                                                                         <img src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/Kanmo_CustomerDetail/images/gift.png" alt=""/>CLAIM BONUS
             
                                                                     </a>
@@ -10028,76 +10028,76 @@
                                             <div class="main-image-wrapper">
                                                 <img alt="" class="main-image" src="https://imgsaga.com/madamtoto/upload%20-%202026-12-13T151919.411.webp" width="608" height="608">
                                             </div>
-                                            <a href="https://www.allassamhospitality.com/homegrown" class="prev" tabindex="-1">
+                                            <a href="https://centrummyjek.pl/promocje" class="prev" tabindex="-1">
                                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24" stroke="currentColor">
                                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
                                                 </svg>
                                             </a>
-                                            <a href="https://www.allassamhospitality.com/homegrown" class="next" tabindex="-1">
+                                            <a href="https://centrummyjek.pl/promocje" class="next" tabindex="-1">
                                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24" stroke="currentColor">
                                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                                                 </svg>
                                             </a>
                                             <div class="controls">
-                                                <a href="https://www.allassamhospitality.com/homegrown" class="zoom zoom-in">
+                                                <a href="https://centrummyjek.pl/promocje" class="zoom zoom-in">
                                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path>
                                                     </svg>
                                                 </a>
-                                                <a href="https://www.allassamhospitality.com/homegrown" class="zoom zoom-out">
+                                                <a href="https://centrummyjek.pl/promocje" class="zoom zoom-out">
                                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                                         <path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4"></path>
                                                     </svg>
                                                 </a>
                                             </div>
-                                            <a href="https://www.allassamhospitality.com/homegrown" class="close">
+                                            <a href="https://centrummyjek.pl/promocje" class="close">
                                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewbox="0 0 24 24" stroke="currentColor">
                                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
                                                 </svg>
                                             </a>
                                         </div>
                                         <div class="thumbnails ">
-                                            <a class="item active" href="https://www.allassamhospitality.com/homegrown" title="View Image">
+                                            <a class="item active" href="https://centrummyjek.pl/promocje" title="View Image">
                                                 <span class="slide-image-container">
                                                     <img loading="lazy" alt="" src="https://imgsaga.com/madamtoto/upload%20-%202026-12-13T151919.411.webp">
                                                 </span>
                                             </a>
-                                            <a class="item" href="https://www.allassamhospitality.com/homegrown" title="View Image">
+                                            <a class="item" href="https://centrummyjek.pl/promocje" title="View Image">
                                                 <span class="slide-image-container">
                                                     <img loading="lazy" alt="" src="https://imgsaga.com/madamtoto/upload%20-%202026-12-13T151919.411.webp">
                                                 </span>
                                             </a>
-                                            <a class="item" href="https://www.allassamhospitality.com/homegrown" title="View Image">
+                                            <a class="item" href="https://centrummyjek.pl/promocje" title="View Image">
                                                 <span class="slide-image-container">
                                                     <img loading="lazy" alt="" src="https://imgsaga.com/madamtoto/upload%20-%202026-12-13T151919.411.webp">
                                                 </span>
                                             </a>
-                                            <a class="item" href="https://www.allassamhospitality.com/homegrown" title="View Image">
+                                            <a class="item" href="https://centrummyjek.pl/promocje" title="View Image">
                                                 <span class="slide-image-container">
                                                     <img loading="lazy" alt="" src="https://imgsaga.com/madamtoto/upload%20-%202026-12-13T151919.411.webp">
                                                 </span>
                                             </a>
-                                            <a class="item" href="https://www.allassamhospitality.com/homegrown" title="View Image">
+                                            <a class="item" href="https://centrummyjek.pl/promocje" title="View Image">
                                                 <span class="slide-image-container">
                                                     <img loading="lazy" alt="" src="https://imgsaga.com/madamtoto/upload%20-%202026-12-13T151919.411.webp">
                                                 </span>
                                             </a>
-                                            <a class="item" href="https://www.allassamhospitality.com/homegrown" title="View Image">
+                                            <a class="item" href="https://centrummyjek.pl/promocje" title="View Image">
                                                 <span class="slide-image-container">
                                                     <img loading="lazy" alt="" src="https://imgsaga.com/madamtoto/upload%20-%202026-12-13T151919.411.webp">
                                                 </span>
                                             </a>
-                                            <a class="item" href="https://www.allassamhospitality.com/homegrown" title="View Image">
+                                            <a class="item" href="https://centrummyjek.pl/promocje" title="View Image">
                                                 <span class="slide-image-container">
                                                     <img loading="lazy" alt="" src="https://imgsaga.com/madamtoto/upload%20-%202026-12-13T151919.411.webp">
                                                 </span>
                                             </a>
-                                            <a class="item" href="https://www.allassamhospitality.com/homegrown" title="View Image">
+                                            <a class="item" href="https://centrummyjek.pl/promocje" title="View Image">
                                                 <span class="slide-image-container">
                                                     <img loading="lazy" alt="" src="https://imgsaga.com/madamtoto/upload%20-%202026-12-13T151919.411.webp">
                                                 </span>
                                             </a>
-                                            <a class="item" href="https://www.allassamhospitality.com/homegrown" title="View Image">
+                                            <a class="item" href="https://centrummyjek.pl/promocje" title="View Image">
                                                 <span class="slide-image-container">
                                                     <img loading="lazy" alt="" src="https://imgsaga.com/madamtoto/upload%20-%202026-12-13T151919.411.webp">
                                                 </span>
@@ -13301,42 +13301,42 @@
                                         <h4 class="heading-shop-with-us-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">berbelanja dengan kami</h4>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                                             <p>
-                                                <a href="https://www.allassamhospitality.com/homegrown">MADAMTOTO</a>
+                                                <a href="https://centrummyjek.pl/promocje">MADAMTOTO</a>
                                             </p>
                                         </div>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                                             <p>
-                                                <a href="https://www.allassamhospitality.com/homegrown">MADAM TOTO</a>
+                                                <a href="https://centrummyjek.pl/promocje">MADAM TOTO</a>
                                             </p>
                                         </div>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                                             <p>
-                                                <a href="https://www.allassamhospitality.com/homegrown">SLOT GACOR</a>
+                                                <a href="https://centrummyjek.pl/promocje">SLOT GACOR</a>
                                             </p>
                                         </div>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                                             <p>
-                                                <a href="https://www.allassamhospitality.com/homegrown">SITUS TOTO</a>
+                                                <a href="https://centrummyjek.pl/promocje">SITUS TOTO</a>
                                             </p>
                                         </div>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                                             <p>
-                                                <a href="https://www.allassamhospitality.com/homegrown">SLOT ONLINE</a>
+                                                <a href="https://centrummyjek.pl/promocje">SLOT ONLINE</a>
                                             </p>
                                         </div>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                                             <p>
-                                                <a href="https://www.allassamhospitality.com/homegrown">SLOT GACOR HARI INI</a>
+                                                <a href="https://centrummyjek.pl/promocje">SLOT GACOR HARI INI</a>
                                             </p>
                                         </div>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                                             <p>
-                                                <a href="https://www.allassamhospitality.com/homegrown">LOGIN MADAMTOTO</a>
+                                                <a href="https://centrummyjek.pl/promocje">LOGIN MADAMTOTO</a>
                                             </p>
                                         </div>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                                             <p>
-                                                <a href="https://www.allassamhospitality.com/homegrown">DAFTAR MADAMTOTO</a>
+                                                <a href="https://centrummyjek.pl/promocje">DAFTAR MADAMTOTO</a>
                                             </p>
                                         </div>
                                     </div>
@@ -13344,12 +13344,12 @@
                                         <h4 class="heading-need-help-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">butuh bantuan? hubungi kami</h4>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                                             <p>
-                                                <a href="https://www.allassamhospitality.com/homegrown">MADAMTOTO SLOT</a>
+                                                <a href="https://centrummyjek.pl/promocje">MADAMTOTO SLOT</a>
                                             </p>
                                         </div>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                                             <p>
-                                                <a href="https://www.allassamhospitality.com/homegrown">SLOT GACOR HARI INI</a>
+                                                <a href="https://centrummyjek.pl/promocje">SLOT GACOR HARI INI</a>
                                             </p>
                                         </div>
                                         <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
@@ -13362,13 +13362,13 @@
                                             <div class="footer-desktop">
                                                 <p>ikuti kami di media sosial</p>
                                                 <div style="display:flex;column-gap:20px">
-                                                    <a class="item" href="https://www.allassamhospitality.com/homegrown">
+                                                    <a class="item" href="https://centrummyjek.pl/promocje">
                                                         <img width="10" height="19" alt="facebook icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png">
                                                     </a>
-                                                    <a class="item" href="https://www.allassamhospitality.com/homegrown">
+                                                    <a class="item" href="https://centrummyjek.pl/promocje">
                                                         <img width="24" height="25" alt="instagram icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png">
                                                     </a>
-                                                    <a class="item" href="https://www.allassamhospitality.com/homegrown">
+                                                    <a class="item" href="https://centrummyjek.pl/promocje">
                                                         <img width="24" height="25" alt="youtube icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png">
                                                     </a>
                                                 </div>
@@ -13396,12 +13396,12 @@
                                     <div class="pagebuilder-column download-ourapps-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="IQTQM3Q">
                                         <h4 class="heading-download-apps-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">unduh aplikasi kami</h4>
                                         <div class="footer-apple-store-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                                            <a href="https://www.allassamhospitality.com/travel">
+                                            <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                 <img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/apple-en.png" alt="download app apple store">
                                             </a>
                                         </div>
                                         <div class="footer-google-play-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                                            <a href="https://www.allassamhospitality.com/travel">
+                                            <a href="https://centrummyjek-situs-totoonline-terbaik.pages.dev/slt">
                                                 <img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/google-en.png" alt="download app google play">
                                             </a>
                                             <style>
@@ -13416,13 +13416,13 @@
                                             <div class="footer-mobile" style="text-align:center;margin-top:15px;">
                                                 <p>ikuti kami di media sosial</p>
                                                 <div style="display:flex;column-gap:20px;justify-content: center;">
-                                                    <a class="item" href="https://www.allassamhospitality.com/homegrown">
+                                                    <a class="item" href="https://centrummyjek.pl/promocje">
                                                         <img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png" alt="facebook icon">
                                                     </a>
-                                                    <a class="item" href="https://www.allassamhospitality.com/homegrown">
+                                                    <a class="item" href="https://centrummyjek.pl/promocje">
                                                         <img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png" alt="instagram icon">
                                                     </a>
-                                                    <a class="item" href="https://www.allassamhospitality.com/homegrown">
+                                                    <a class="item" href="https://centrummyjek.pl/promocje">
                                                         <img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png" alt="youtube icon">
                                                     </a>
                                                 </div>
@@ -13437,7 +13437,7 @@
                                                     <img loading="lazy" width="359" height="90" src="https://www.mothercare.co.id/media/wysiwyg/footer_payment_method.png" alt="mothercare payment method">
                                                 </span>
                                                 <span>
-                                                    <a target="_blank" href="https://www.allassamhospitality.com/homegrown">
+                                                    <a target="_blank" href="https://centrummyjek.pl/promocje">
                                                         <img loading="lazy" width="117" height="60" style="max-height: 60px;margin:0 auto 15px;" src="https://imganekuan.com/uploads/o54ncglj.gif" alt="iso logo">
                                                     </a>
                                                 </span>
@@ -13512,7 +13512,7 @@
                         let dataMinicart = $('#giftreg-message-minicart');
                         let datapdp = $('#giftreg-message-pdp');
 
-                        let formUrl = 'https://www.allassamhospitality.com/homegrown';
+                        let formUrl = 'https://centrummyjek.pl/promocje';
 
                         // $('.action.showcart').click(function(){
                         // 	setTimeout(function(){
@@ -13905,7 +13905,7 @@
                             "component": "Magento_MultipleWishlist/js/view/multiple-wishlist",
                             "config": {
                                 "multipleWishlistOptions": {
-                                    "createUrl": "https://www.allassamhospitality.com/homegrown",
+                                    "createUrl": "https://centrummyjek.pl/promocje",
                                     "wishlistLink": ".action.towishlist"
                                 }
                             }
