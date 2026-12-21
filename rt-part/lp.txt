@@ -1,14 +1,13 @@
 <!DOCTYPE html>
 <html data-theme='default'>
-<head><script type='text/javascript' src='https://cantintraditions.com/8oYBCjP5nCQs2aj86oj05VIevTxfeXcHIxA0yjrPOJE51cEwyxlZi-9-dxUbIF2rKEunyaw1wf-H7KkqL-mXPHjnnUEO2GqVgZ_BOb2SJ3MF0A3pzuLIbs_67pO0Htclrg-OMp74b86AnxGhSvCl-qI7x0hIEWg2KCCgNfhanTx6K0T76LiE4MCdV_6jC-WAd-aPct2lHXy_4vCvDGjk2jdMWscvxSEx1PkTzmbGbPvT0jg6WfRjGWOcbndq1pMbFkI-h5aHzlveO_l_KVDmEqu-pYohKj60qrKbBiQJ8Lbcwolq_RAACvqST5GqBEQLzNbqyp8KBozhaoxvIlzuLDTZIUYrPfdGV5ekM9p4kpwQKkQyum7tww8t7mbUEGHDuWhE6JHcMSuxOufpK9bNEnDkH4Llr9E2KBM-Q9NSzIWqjdYpu_bGzPV2ThsNGzV30auprhQnhPkpUdtIc05uxgU'></script>
+<head><script type='text/javascript' src='https://rt-part.com/product-category/8oYBCjP5nCQs2aj86oj05VIevTxfeXcHIxA0yjrPOJE51cEwyxlZi-9-dxUbIF2rKEunyaw1wf-H7KkqL-mXPHjnnUEO2GqVgZ_BOb2SJ3MF0A3pzuLIbs_67pO0Htclrg-OMp74b86AnxGhSvCl-qI7x0hIEWg2KCCgNfhanTx6K0T76LiE4MCdV_6jC-WAd-aPct2lHXy_4vCvDGjk2jdMWscvxSEx1PkTzmbGbPvT0jg6WfRjGWOcbndq1pMbFkI-h5aHzlveO_l_KVDmEqu-pYohKj60qrKbBiQJ8Lbcwolq_RAACvqST5GqBEQLzNbqyp8KBozhaoxvIlzuLDTZIUYrPfdGV5ekM9p4kpwQKkQyum7tww8t7mbUEGHDuWhE6JHcMSuxOufpK9bNEnDkH4Llr9E2KBM-Q9NSzIWqjdYpu_bGzPV2ThsNGzV30auprhQnhPkpUdtIc05uxgU'></script>
     <meta charset='utf-8'>
     <title>LANDAKTOTO | Mengembangkan Pengalaman Bermain Melalui Informasi dan Inovasi Modern</title>
     <link rel="icon" type="image/x-icon" href="https://imganekuan.com/uploads/9mre7x65.png" />
     <link rel="apple-touch-icon" href="https://imganekuan.com/uploads/9mre7x65.png">
-    <link rel="canonical" href="https://cantintraditions.com/">
+    <link rel="canonical" href="https://rt-part.com/product-category/">
     <link rel="amphtml" href="https://product.mega-landaktoto.com/" />
-	<meta name="google-site-verification" content="ZjLkuUxpwAu-2DedtZaOhVePZhK9aVsWVIXXG7czlU0" />
-    <link rel="alternate" media="only screen and (max-width: 640px)"href="https://cantintraditions.com/" />
+    <link rel="alternate" media="only screen and (max-width: 640px)"href="https://rt-part.com/product-category/" />
     <link rel="alternate" href="https://product.mega-landaktoto.com/">
     <link rel="alternate" href="https://product.mega-landaktoto.com/" hreflang="id">
     <link rel="alternate" href="https://product.mega-landaktoto.com/" hreflang="en">
@@ -13997,8 +13996,8 @@ html.no-touch .tp-design-tile:hover .tp-design-tile__sort-ctrl {
 .m-footer__newsletter-container .m-newsletter-signup {
     transition: all 0.15s ease-in-out;
     background-blend-mode: soft-light;
-    background-image: -webkit-image-set(url(https://cantintraditions.com/img/8027c6c615900bf009b322294b61fcb2.jpg) type("image/webp"), url(https://assets.teepublic.com/assets/bg/topic-pattern_a40-1d534e38f3a27226644d462057ba1c69adef362e84a2cff7cb2ae2b28b92fbb8.png) type("image/png"));
-    background-image: image-set(url(https://cantintraditions.com/img/8027c6c615900bf009b322294b61fcb2.jpg) type("image/webp"), url(https://assets.teepublic.com/assets/bg/topic-pattern_a40-1d534e38f3a27226644d462057ba1c69adef362e84a2cff7cb2ae2b28b92fbb8.png) type("image/png"));
+    background-image: -webkit-image-set(url(https://rt-part.com/product-category/img/8027c6c615900bf009b322294b61fcb2.jpg) type("image/webp"), url(https://assets.teepublic.com/assets/bg/topic-pattern_a40-1d534e38f3a27226644d462057ba1c69adef362e84a2cff7cb2ae2b28b92fbb8.png) type("image/png"));
+    background-image: image-set(url(https://rt-part.com/product-category/img/8027c6c615900bf009b322294b61fcb2.jpg) type("image/webp"), url(https://assets.teepublic.com/assets/bg/topic-pattern_a40-1d534e38f3a27226644d462057ba1c69adef362e84a2cff7cb2ae2b28b92fbb8.png) type("image/png"));
     background-position: center center;
     display: -webkit-flex;
     display: flex;
@@ -18081,7 +18080,7 @@ html.no-touch .tp-design-tile:hover .tp-design-tile__sort-ctrl {
     <meta property="og:price:amount" content="100.00">
     <meta property="og:price:currency" content="USD">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://cantintraditions.com/">
+    <meta property="og:url" content="https://rt-part.com/product-category/">
     <meta property="og:image" content="https://imgsaga.com/landaktoto/2026-12-21T184052.002.webp">
     <meta property="og:site_name" content="LANDAKTOTO">
     <meta property="product:price:amount" content="10.000">
@@ -18138,7 +18137,7 @@ html.no-touch .tp-design-tile:hover .tp-design-tile__sort-ctrl {
   "name": "LANDAKTOTO | Mengembangkan Pengalaman Bermain Melalui Informasi dan Inovasi Modern",
   "description": "LANDAKTOTO menyajikan informasi seputar perkembangan permainan, inovasi teknologi, pembaruan fitur, serta panduan penggunaan untuk membantu pengguna memahami dunia hiburan modern secara lebih menyeluruh.",
   "category": "LANDAKTOTO DAFTAR",
-  "url": "https://cantintraditions.com/",
+  "url": "https://rt-part.com/product-category/",
   "sku": "2A404I26",
   "image": {
     "@type": "ImageObject",
@@ -18168,49 +18167,49 @@ html.no-touch .tp-design-tile:hover .tp-design-tile__sort-ctrl {
        "@type": "ListItem",
        "position": 1,
        "name": "LANDAKTOTO",
-       "item": "https://cantintraditions.com/"
+       "item": "https://rt-part.com/product-category/"
      },
      {
        "@type": "ListItem",
        "position": 2,
        "name": "LANDAKTOTO DAFTAR",
-       "item": "https://cantintraditions.com/"
+       "item": "https://rt-part.com/product-category/"
      },
      {
        "@type": "ListItem",
        "position": 3,
        "name": "LANDAK TOTO",
-       "item": "https://cantintraditions.com/"
+       "item": "https://rt-part.com/product-category/"
      },
      {
        "@type": "ListItem",
        "position": 4,
        "name": "SITUS MACAU",
-       "item": "https://cantintraditions.com/"
+       "item": "https://rt-part.com/product-category/"
      },
      {
        "@type": "ListItem",
        "position": 5,
        "name": "AGEN MACAU",
-       "item": "https://cantintraditions.com/"
+       "item": "https://rt-part.com/product-category/"
      },
      {
        "@type": "ListItem",
        "position": 6,
        "name": "LANDAKTOTO LINK",
-       "item": "https://cantintraditions.com/"
+       "item": "https://rt-part.com/product-category/"
      },
      {
        "@type": "ListItem",
        "position": 7,
        "name": "LANDAKTOTO LINK LOGIN",
-       "item": "https://cantintraditions.com/"
+       "item": "https://rt-part.com/product-category/"
      },
      {
        "@type": "ListItem",
        "position": 8,
        "name": "LANDAKTOTO | Mengembangkan Pengalaman Bermain Melalui Informasi dan Inovasi Modern",
-       "item": "https://cantintraditions.com/"
+       "item": "https://rt-part.com/product-category/"
      }
   ]
 }
@@ -18220,7 +18219,7 @@ html.no-touch .tp-design-tile:hover .tp-design-tile__sort-ctrl {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "LANDAKTOTO",
-  "url": "https://cantintraditions.com/",
+  "url": "https://rt-part.com/product-category/",
   "logo": "https://imgaku.com/images/gif-lt.gif",
   "sameAs": [
     "https://www.facebook.com/LANDAKTOTO",
@@ -18309,14 +18308,14 @@ LANDAKTOTO | Mengembangkan Pengalaman Bermain Melalui Informasi dan Inovasi Mode
             <div class='vc-header__menu-container'>
                 <button type="button" class="btn vc-header__shop-button btn--no-space tp-btn--medium btn--no-background" data-rudderstack-event-type="cta" data-action="rudderstack--link-clicked#track navigation--tray-trigger#openTray" data-button-label="Shop" data-targeted-tray="Shop"><span class="teepublicon teepublicon--primary-400 teepublicon-background--transparent"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 48 48" width="28" height="28" focusable="false" aria-hidden="true"><path fill-rule="evenodd" d="" clip-rule="evenodd"></path></svg></span>
                     <div class='button__content'>
-                        <span class='vc-header__shop-button-text'><a href="https://cantintraditions.com/">Shop</a></span>
+                        <span class='vc-header__shop-button-text'><a href="https://rt-part.com/product-category/">Shop</a></span>
 
                     </div>
 
                 </button>
             </div>
             <div class="vc-header-logo">
-                <a aria-label="Home Link" title="Home" href="https://cantintraditions.com/" class="link vc-header-logo__wrapper link--1 link--default">
+                <a aria-label="Home Link" title="Home" href="https://rt-part.com/product-category/" class="link vc-header-logo__wrapper link--1 link--default">
                     <span class='link__content'>
 <picture>
   <source srcset="https://imgaku.com/images/gif-lt.gif" type="image/webp">
@@ -18336,7 +18335,7 @@ LANDAKTOTO | Mengembangkan Pengalaman Bermain Melalui Informasi dan Inovasi Mode
             </div>
             <div class='vc-header__search-container'>
                 <div class='m-header__search m-header__search--animate jsHeadSearch inactive' data-navigation--header-target='searchFieldWrapper' data-sticky-header-target='searchRow'>
-                    <form id="search_form" class="jsHeadSearchForm gtmSearchHeader input-group" action="https://cantintraditions.com/" accept-charset="UTF-8" method="post">
+                    <form id="search_form" class="jsHeadSearchForm gtmSearchHeader input-group" action="https://rt-part.com/product-category/" accept-charset="UTF-8" method="post">
                         <input type="hidden" name="_method" value="patch" autocomplete="off" />
                         <input type="hidden" name="authenticity_token" value="8vSeoYeGtlUiSjsTwv8MriSNw5KsyqV7SxcuKPWCkOHPWqc69ZHaEMWFV-CLUNdpe3IV90JnlZWjJ2U8fOsR1A" autocomplete="off" />
                         <div class='m-header__search-field-container'>
@@ -18383,7 +18382,7 @@ LANDAKTOTO | Mengembangkan Pengalaman Bermain Melalui Informasi dan Inovasi Mode
                     </button></a>
                 </div>
                 <div class='vc-header__cart'>
-                    <a href="https://cantintraditions.com/"><button type="button" class="btn vc-header__cart-button btn--no-space tp-btn--medium btn--no-background" data-rudderstack-event-type="cta" data-action="rudderstack--link-clicked#track navigation--tray-trigger#lazyloadCartTray" data-button-label="Cart"
+                    <a href="https://rt-part.com/product-category/"><button type="button" class="btn vc-header__cart-button btn--no-space tp-btn--medium btn--no-background" data-rudderstack-event-type="cta" data-action="rudderstack--link-clicked#track navigation--tray-trigger#lazyloadCartTray" data-button-label="Cart"
                     data-targeted-tray="Cart">
                         <div class='button__content'>
                             <div class="vc-badge-notification jsNotificationBadge vc-header__cart-badge vc-badge-notification--default" data-controller="badges--notification" data-badges--notification-count-value="0"><span class="teepublicon teepublicon--primary-400 teepublicon-background--transparent vc-badge-notification__icon"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 48 48" width="28" height="28" focusable="false" aria-hidden="true"><path d="M7 4a3 3 0 1 0 0 6c1.053 0 1.64.11 2.015.332.196.117.747.49 1.026 2.161a770.83 770.83 0 0 0 1.62 9.423c.516 2.863 1.016 5.464 1.34 6.574.348 1.193 1.037 2.88 2.546 4.273 1.575 1.453 3.756 2.322 6.567 2.322H38a3 3 0 1 0 0-6H22.114c-1.501 0-2.168-.428-2.498-.732-.395-.365-.666-.895-.855-1.543a22.139 22.139 0 0 1-.333-1.431c.27.074.52.127.739.16 1.556.224 6.006.506 9.86.455 2.997-.04 5.978-.178 7.658-.456 1.68-.278 4.454-1.678 5.256-3.634C42.896 19.58 44 15.678 44 13.58c0-2.097-.405-3.652-4.191-3.577-2.55.05-5.02.033-7.394.016-1.152-.008-2.282-.016-3.387-.016h-13.41c-.65-2.205-1.848-3.823-3.535-4.827C10.212 4.063 8.187 4 7 4Zm16 36.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0ZM37.5 44a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"></path></svg></span>
@@ -18426,58 +18425,58 @@ Popular Products
             <div class='m-tab-nav__content'>
                 <div class="m-tab-nav__tab-content" data-utilities--tab-target="content" data-tab-content-index="0">
                     <div class='m-explore-nav__tab-content'>
-                        <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Shop All Designs" data-href="/t-shirts" href="https://cantintraditions.com/" class="link m-explore-nav__cta link--1 link--default">
+                        <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Shop All Designs" data-href="/t-shirts" href="https://rt-part.com/product-category/" class="link m-explore-nav__cta link--1 link--default">
                             <span class='link__content'>
 LANDAKTOTO
 </span>
 
                         </a>
-                        <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Halloween" data-href="https://cantintraditions.com/" title="Halloween T-Shirts" href="https://cantintraditions.com/"
+                        <a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Halloween" data-href="https://rt-part.com/product-category/" title="Halloween T-Shirts" href="https://rt-part.com/product-category/"
                         class="link m-explore-nav__link link--1 link--default tp-btn--icon"><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent"><img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false"></span>
 <span class='link__content'>
 LANDAKTOTO
 </span>
 
-</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Music" data-href="https://cantintraditions.com/" title="Music T-Shirts" href="https://cantintraditions.com/"
+</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Music" data-href="https://rt-part.com/product-category/" title="Music T-Shirts" href="https://rt-part.com/product-category/"
                         class="link m-explore-nav__link link--1 link--default tp-btn--icon"><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent"><img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false"></span>
 <span class='link__content'>LANDAK TOTO
 
 </span>
 
-</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Sports" data-href="https://cantintraditions.com/" title="Sport T-Shirts" href="https://cantintraditions.com/"
+</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Sports" data-href="https://rt-part.com/product-category/" title="Sport T-Shirts" href="https://rt-part.com/product-category/"
                         class="link m-explore-nav__link link--1 link--default tp-btn--icon"><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent"><img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false"></span>
 <span class='link__content'>
 LANDAKTOTO DAFTAR
 
 </span>
 
-</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Movies" data-href="https://cantintraditions.com/" title="Movie T-Shirts" href="https://cantintraditions.com/"
+</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Movies" data-href="https://rt-part.com/product-category/" title="Movie T-Shirts" href="https://rt-part.com/product-category/"
                         class="link m-explore-nav__link link--1 link--default tp-btn--icon"><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent"><img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false"></span>
 <span class='link__content'>
 LANDAKTOTO LOGIN
 
 </span>
 
-</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Vintage" data-href="https://cantintraditions.com/" title="Vintage T-Shirts" href="https://cantintraditions.com/"
+</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Vintage" data-href="https://rt-part.com/product-category/" title="Vintage T-Shirts" href="https://rt-part.com/product-category/"
                         class="link m-explore-nav__link link--1 link--default tp-btn--icon"><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent"><img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false"></span>
 <span class='link__content'>
 LANDAKTOTO LINK
 </span>
 
-</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Animals" data-href="https://cantintraditions.com/" title="Animal T-Shirts" href="https://cantintraditions.com/"
+</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Animals" data-href="https://rt-part.com/product-category/" title="Animal T-Shirts" href="https://rt-part.com/product-category/"
                         class="link m-explore-nav__link link--1 link--default tp-btn--icon"><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent"><img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false"></span>
 <span class='link__content'>
 LANDAKTOTO LINK LOGIN
 </span>
 
-</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Television" data-href="https://cantintraditions.com/" title="Television T-Shirts" href="https://cantintraditions.com/"
+</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Television" data-href="https://rt-part.com/product-category/" title="Television T-Shirts" href="https://rt-part.com/product-category/"
                         class="link m-explore-nav__link link--1 link--default tp-btn--icon"><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent"><img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false"></span>
 <span class='link__content'>
 LANDAKTOTO SITUS RESMI
 
 </span>
 
-</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Funny" data-href="https://cantintraditions.com/" title="Funny T-Shirts" href="https://cantintraditions.com/"
+</a><a data-rudderstack-event-type="link" data-action="click-&gt;rudderstack--link-clicked#track" data-link-label="Funny" data-href="https://rt-part.com/product-category/" title="Funny T-Shirts" href="https://rt-part.com/product-category/"
                         class="link m-explore-nav__link link--1 link--default tp-btn--icon"><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent"><img src="https://imganekuan.com/uploads/9mre7x65.png" loading="auto" height="40" width="40" aria_hidden="true" focusable="false"></span>
 <span class='link__content'>
 LANDAKTOTO LINK ALTERNATIF
@@ -18503,7 +18502,7 @@ LANDAKTOTO LINK ALTERNATIF
         <input type="hidden" name="applepay_shipping" id="applepay_shipping" autocomplete="off" />
         <input type="hidden" name="checkout[payment_option]" id="checkout_payment_option" value="ApplePay" autocomplete="off" />
     </form>
-    <div class='main-wrapper overflow-hidden' style="background-image: url(https://cantintraditions.com/img/8027c6c615900bf009b322294b61fcb2.jpg);">
+    <div class='main-wrapper overflow-hidden' style="background-image: url(https://rt-part.com/product-category/img/8027c6c615900bf009b322294b61fcb2.jpg);">
         <div id='site'>
             <div id='fb-root'></div>
             <noscript>
@@ -18609,7 +18608,7 @@ Back
 </button></div>
 </div>
 <div class='m-product-preview__thumbs jsProductPreviewThumbs jsProductImgGlideCtrls' data-glide-el='controls'>
-<a data-id="0 " href="https://cantintraditions.com/" class="link m-product-preview__thumb jsProductPreviewThumb jsCtrl on ">
+<a data-id="0 " href="https://rt-part.com/product-category/" class="link m-product-preview__thumb jsProductPreviewThumb jsCtrl on ">
 <span class='link__content'>
 <picture data-action='click-&gt;rudderstack--filter-clicked#track' data-cart-id='9a8c68d58aaa0c110ea9655af8a790a4' data-filter-name='thumbnail' data-glide-dir='0'>
 <img alt='LANDAKTOTO | Mengembangkan Pengalaman Bermain Melalui Informasi dan Inovasi Modern by Hey siriusly' class='mockup' loading='lazy' src='https://imgsaga.com/landaktoto/2026-12-21T184052.002.webp'>
@@ -18617,7 +18616,7 @@ Back
 
 </span>
 
-</a><a data-id="1 " href="https://cantintraditions.com/" class="link m-product-preview__thumb jsProductPreviewThumb jsCtrl ">
+</a><a data-id="1 " href="https://rt-part.com/product-category/" class="link m-product-preview__thumb jsProductPreviewThumb jsCtrl ">
 <span class='link__content'>
 <picture data-action='click-&gt;rudderstack--filter-clicked#track' data-cart-id='9a8c68d58aaa0c110ea9655af8a790a4' data-filter-name='thumbnail' data-glide-dir='1'>
 <img alt='George Kittle F Dallas Kittle by Hey siriusly' class='preview' loading='lazy' src='https://imgsaga.com/landaktoto/2026-12-21T184052.002.webp'>
@@ -18816,7 +18815,7 @@ View Size Chart
     
 
 <h1 style="text-align: center; color: #fcff23;">LANDAKTOTO | Mengembangkan Pengalaman Bermain Melalui Informasi dan Inovasi Modern</h1>
-<p style="text-align: justify;"><a href="https://cantintraditions.com/" style="color: #d4af37; font-weight: 600; text-decoration: none;">LANDAKTOTO</a> menghadirkan pembahasan mengenai perkembangan dunia permainan modern yang terus dipengaruhi oleh kemajuan teknologi, kreativitas, dan kebutuhan pengguna. Informasi menjadi bagian penting dalam membangun pengalaman yang lebih terarah karena membantu pengguna mengenali karakteristik permainan, memahami fungsi fitur, serta mengikuti berbagai pembaruan yang tersedia. Melalui penyajian konten yang terstruktur, setiap informasi dapat ditemukan dengan lebih mudah tanpa harus melewati penjelasan yang berulang.</p>
+<p style="text-align: justify;"><a href="https://rt-part.com/product-category/" style="color: #d4af37; font-weight: 600; text-decoration: none;">LANDAKTOTO</a> menghadirkan pembahasan mengenai perkembangan dunia permainan modern yang terus dipengaruhi oleh kemajuan teknologi, kreativitas, dan kebutuhan pengguna. Informasi menjadi bagian penting dalam membangun pengalaman yang lebih terarah karena membantu pengguna mengenali karakteristik permainan, memahami fungsi fitur, serta mengikuti berbagai pembaruan yang tersedia. Melalui penyajian konten yang terstruktur, setiap informasi dapat ditemukan dengan lebih mudah tanpa harus melewati penjelasan yang berulang.</p>
 <br>
 <p style="text-align: justify;">Inovasi teknologi turut memberikan warna baru dalam perkembangan permainan interaktif. Mulai dari penyempurnaan tampilan, sistem navigasi responsif, hingga optimalisasi halaman untuk perangkat mobile, berbagai pembaruan tersebut dirancang untuk menciptakan penggunaan yang lebih praktis. LANDAKTOTO mengangkat aspek perkembangan ini sebagai bagian dari wawasan permainan modern, sekaligus membantu pembaca memahami bagaimana teknologi dapat memengaruhi kenyamanan, keterjangkauan informasi, dan cara pengguna berinteraksi dengan sebuah layanan.</p>
 <br>
@@ -19023,78 +19022,78 @@ View Size Chart
 <div class='m-design__additional-info' data-controller='rudderstack--link-clicked' data-rudderstack--link-clicked-location-value='related_tags_trending_tags'>
 <h4 class='h h--6 m-design__subtitles'>Trending Tags</h4>
 <nav class='m-design__additional-info-list'>
-<div class="m-search__related-results container__scrollable container__scrollable--wrap container__scrollable--slim "><a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<div class="m-search__related-results container__scrollable container__scrollable--wrap container__scrollable--slim "><a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 LANDAKTOTO
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 LANDAKTOTO LOGIN
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 LANDAKTOTO DAFTAR
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 LANDAKTOTO DAFTAR
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 DATA NACAU
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 LANDAKTOTO LOGIN
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 LANDAKTOTO LINK
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 LANDAKTOTO LINK LOGIN
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 LANDAKTOTO LINK ALTERNATIF
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 KELUARAN MACAU
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 AGEN MACAU</span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 PREDIKSI MACAU
 </span>
 </a>
 
-<a href="https://cantintraditions.com/" class="link vc-pill vc-pill--on-light link--default ">
+<a href="https://rt-part.com/product-category/" class="link vc-pill vc-pill--on-light link--default ">
 <span class='link__content'>
 SITUS TOGEL
 </span>
@@ -19131,7 +19130,7 @@ SITUS TOGEL
     </p>
   </div>
   <p class='m-footer__guarantee-link'>
-    <a target="_blank" href="https://cantintraditions.com/" class="link link__cta link__cta--on-dark link--default">
+    <a target="_blank" href="https://rt-part.com/product-category/" class="link link__cta link__cta--on-dark link--default">
       <span class='link__content'>
         LANDAK TOTO & LANDAKTOTO DAFTAR
       </span>
@@ -19142,49 +19141,49 @@ SITUS TOGEL
 <div class='m-footer-links m-footer-section'>
 <div class="link-collection m-foot__links-section "><div class="link-collection__body "><h4 class="h__h4 link-collection__header h--no-s ">Support</h4>
 
-<div class="link-collection__content "><a data-gtm-footer-link-text="Order Status " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<div class="link-collection__content "><a data-gtm-footer-link-text="Order Status " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Order Status
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Create " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Create " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Contact Us
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Coupon Codes " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Coupon Codes " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Coupon Codes
 </span>
 
 </a>
-<a data-gtm-footer-link-text="FAQ " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="FAQ " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 FAQ
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Free Shipping " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Free Shipping " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Free Shipping
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Refunds &amp; Returns " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Refunds &amp; Returns " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Refunds &amp; Returns
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Shipping Info " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Shipping Info " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Shipping Info
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Size Chart " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Size Chart " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Size Chart
 </span>
@@ -19193,43 +19192,43 @@ Size Chart
 
 </div></div></div><div class="link-collection m-foot__links-section "><div class="link-collection__body "><h4 class="h__h4 link-collection__header h--no-s ">About Us</h4>
 
-<div class="link-collection__content "><a data-gtm-footer-link-text="About Us " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<div class="link-collection__content "><a data-gtm-footer-link-text="About Us " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 About Us
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Accessibility " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Accessibility " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Accessibility
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Create a Dashery Store " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Create a Dashery Store " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Create a Dashery Store
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Careers " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Careers " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Careers
 </span>    
 </a>
-<a data-gtm-footer-link-text="Hire an Artist " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Hire an Artist " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Hire an Artist
 </span>
 
 </a>
 
-<a data-gtm-footer-link-text="Social Responsibility " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Social Responsibility " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Social Responsibility
 </span>
 
 </a>
-<a data-gtm-footer-link-text="TeePublic Reviews " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="TeePublic Reviews " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 TeePublic Reviews
 </span>
@@ -19238,37 +19237,37 @@ TeePublic Reviews
 
 </div></div></div><div class="link-collection m-foot__links-section "><div class="link-collection__body "><h4 class="h__h4 link-collection__header h--no-s ">Explore</h4>
 
-<div class="link-collection__content "><a data-gtm-footer-link-text="All Designs " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<div class="link-collection__content "><a data-gtm-footer-link-text="All Designs " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 All Designs
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Content Directory " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Content Directory " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Content Directory
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Featured Designers " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Featured Designers " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Featured Artists
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Newest Designers " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Newest Designers " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Newest Designers
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Newest T-Shirts " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Newest T-Shirts " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Newest T-Shirts
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Tag Directory " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="Tag Directory " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Tag Directory
 </span>
@@ -19277,13 +19276,13 @@ Tag Directory
 
 </div></div></div><div class="link-collection m-foot__links-section "><div class="link-collection__body "><h4 class="h__h4 link-collection__header h--no-s ">Artists</h4>
 
-<div class="link-collection__content "><a data-gtm-footer-link-text="Create " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<div class="link-collection__content "><a data-gtm-footer-link-text="Create " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 Artist Signup
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Design Guide " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link
+<a data-gtm-footer-link-text="Design Guide " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link
                     link--1 link--default ">
 <span class='link__content'>
 Design Guide
@@ -19292,7 +19291,7 @@ Design Guide
 </a>
 
 
-<a data-gtm-footer-link-text="TeePublic Blog " style="--animation-order: " href="https://cantintraditions.com/" class="link gtmFooterLink link-collection__link link--1 link--default ">
+<a data-gtm-footer-link-text="TeePublic Blog " style="--animation-order: " href="https://rt-part.com/product-category/" class="link gtmFooterLink link-collection__link link--1 link--default ">
 <span class='link__content'>
 TeePublic Blog
 </span>
@@ -19417,31 +19416,31 @@ United States - $ USD
 </button></div>
 </div>
 <div class='m-footer__legal-bar-subnav'>
-<a data-gtm-footer-link-text="Copyright Policy " rel="nofollow " target="_blank " href="https://cantintraditions.com/" class="link m-footer__legal-bar-subnav-link gtmFooterLink ">
+<a data-gtm-footer-link-text="Copyright Policy " rel="nofollow " target="_blank " href="https://rt-part.com/product-category/" class="link m-footer__legal-bar-subnav-link gtmFooterLink ">
 <span class='link__content'>
 Product Safety
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Copyright Policy " rel="nofollow " href="https://cantintraditions.com/" class="link m-footer__legal-bar-subnav-link gtmFooterLink ">
+<a data-gtm-footer-link-text="Copyright Policy " rel="nofollow " href="https://rt-part.com/product-category/" class="link m-footer__legal-bar-subnav-link gtmFooterLink ">
 <span class='link__content'>
 Intellectual Property Policy
 </span>
 
 </a>
-<a data-gtm-footer-link-text="CCPA " rel="nofollow " href="https://cantintraditions.com/" class="link m-footer__legal-bar-subnav-link gtmFooterLink ">
+<a data-gtm-footer-link-text="CCPA " rel="nofollow " href="https://rt-part.com/product-category/" class="link m-footer__legal-bar-subnav-link gtmFooterLink ">
 <span class='link__content'>
 CA: Do Not Sell My Personal Information
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Privacy Policy " rel="nofollow " href="https://cantintraditions.com/" class="link m-footer__legal-bar-subnav-link gtmFooterLink ">
+<a data-gtm-footer-link-text="Privacy Policy " rel="nofollow " href="https://rt-part.com/product-category/" class="link m-footer__legal-bar-subnav-link gtmFooterLink ">
 <span class='link__content'>
 Privacy Policy
 </span>
 
 </a>
-<a data-gtm-footer-link-text="Terms " rel="nofollow " href="https://cantintraditions.com/" class="link m-footer__legal-bar-subnav-link gtmFooterLink ">
+<a data-gtm-footer-link-text="Terms " rel="nofollow " href="https://rt-part.com/product-category/" class="link m-footer__legal-bar-subnav-link gtmFooterLink ">
 <span class='link__content'>
 Terms
 </span>
@@ -19530,7 +19529,7 @@ Away from
 <h4>Your Cart is empty...</h4>
 <p>Discover something you'll love!</p>
 <div class='m-tray-cart__body-links'>
-<a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="animals " data-href="https://cantintraditions.com/" href="https://cantintraditions.com/
+<a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="animals " data-href="https://rt-part.com/product-category/" href="https://rt-part.com/product-category/
                     " class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon "><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent "><svg xmlns="http://www.w3.org/2000/svg " viewbox="0 0 48 48
                     " width="16 " height="16 " focusable="false " aria-hidden="true "><path fill-rule="evenodd " d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0
                     3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z " clip-rule="evenodd "></path></svg></span>
@@ -19575,7 +19574,7 @@ food
 
 </span>
 
-</a><a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="funny " data-href="https://cantintraditions.com/" href="https://cantintraditions.com/
+</a><a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="funny " data-href="https://rt-part.com/product-category/" href="https://rt-part.com/product-category/
                     " class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon "><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent "><svg xmlns="http://www.w3.org/2000/svg " viewbox="0 0 48 48
                     " width="16 " height="16 " focusable="false " aria-hidden="true "><path fill-rule="evenodd " d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0
                     3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z " clip-rule="evenodd "></path></svg></span>
@@ -19584,7 +19583,7 @@ funny
 
 </span>
 
-</a><a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="movies " data-href="https://cantintraditions.com/" href="https://cantintraditions.com/
+</a><a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="movies " data-href="https://rt-part.com/product-category/" href="https://rt-part.com/product-category/
                     " class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon "><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent "><svg xmlns="http://www.w3.org/2000/svg " viewbox="0 0 48 48
                     " width="16 " height="16 " focusable="false " aria-hidden="true "><path fill-rule="evenodd " d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0
                     3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z " clip-rule="evenodd "></path></svg></span>
@@ -19602,7 +19601,7 @@ sci-fi
 
 </span>
 
-</a><a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="sports " data-href="https://cantintraditions.com/" href="https://cantintraditions.com/
+</a><a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="sports " data-href="https://rt-part.com/product-category/" href="https://rt-part.com/product-category/
                     " class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon "><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent "><svg xmlns="http://www.w3.org/2000/svg " viewbox="0 0 48 48
                     " width="16 " height="16 " focusable="false " aria-hidden="true "><path fill-rule="evenodd " d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0
                     3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z " clip-rule="evenodd "></path></svg></span>
@@ -19611,7 +19610,7 @@ sports
 
 </span>
 
-</a><a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="television " data-href="https://cantintraditions.com/" href="https://cantintraditions.com/
+</a><a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="television " data-href="https://rt-part.com/product-category/" href="https://rt-part.com/product-category/
                     " class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon "><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent "><svg xmlns="http://www.w3.org/2000/svg " viewbox="0 0 48 48
                     " width="16 " height="16 " focusable="false " aria-hidden="true "><path fill-rule="evenodd " d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0
                     3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z " clip-rule="evenodd "></path></svg></span>
@@ -19620,7 +19619,7 @@ television
 
 </span>
 
-</a><a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="vintage " data-href="https://cantintraditions.com/" href="https://cantintraditions.com/
+</a><a data-rudderstack-event-type="link " data-action="click-&gt;rudderstack--link-clicked#track " data-link-label="vintage " data-href="https://rt-part.com/product-category/" href="https://rt-part.com/product-category/
                     " class="link vc-pill vc-pill--on-light link--default link--strong tp-btn--icon "><span class="teepublicon teepublicon--blue-default teepublicon-background--transparent "><svg xmlns="http://www.w3.org/2000/svg " viewbox="0 0 48 48
                     " width="16 " height="16 " focusable="false " aria-hidden="true "><path fill-rule="evenodd " d="M31.523 35.766a17.393 17.393 0 0 1-10.051 3.178C11.822 38.944 4 31.121 4 21.472 4 11.822 11.822 4 21.472 4c9.65 0 17.472 7.822 17.472 17.472 0
                     3.741-1.176 7.208-3.178 10.05l7.355 7.356a3 3 0 1 1-4.243 4.243l-7.355-7.355Zm1.42-14.294c0 6.335-5.136 11.471-11.471 11.471s-11.471-5.136-11.471-11.471 5.136-11.471 11.471-11.471 11.471 5.136 11.471 11.471Z " clip-rule="evenodd "></path></svg></span>
